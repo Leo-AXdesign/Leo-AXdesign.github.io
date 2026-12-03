@@ -1,6 +1,7 @@
 // 이 파일은 tools/build-articles.py 가 만듭니다. 직접 고치지 마세요.
 // 글은 content/articles/*.md 에서 고칩니다.
 const ARTICLES = [
+  { slug: "figma-workspace-publish-templates-skills", title: "디자인 크릿 프롬프트를 슬랙에서 복사해 쓰던 팀에게, 피그마가 템플릿과 스킬의 게시 범위에 워크스페이스를 더했다", desc: "11월 30일 피그마가 FigJam·슬라이드·메이크 템플릿과 에이전트 스킬을 워크스페이스에 게시할 수 있게 했다. 엔터프라이즈 플랜에 먼저 나가는 이 기능이 팀·조직 게시와 어떻게 다른지, 도움말에 적힌 스킬 만드는 법과 제한을 함께 옮겼다.", date: "2026-12-03", tag: "AI 디자인", min: 6, views: ["ai", "tool", "uiux"] },
   { slug: "figma-agent-figjam-slides-ga-board-to-deck", title: "스티커 더미를 스펙 한 장으로, 스펙을 발표 초안으로. 피그마 에이전트가 피그잼과 슬라이드로 들어왔다", desc: "피그마가 11월 23일 에이전트를 피그잼과 슬라이드에서 모든 유료 플랜에 정식으로 열었다. 보드 정리, 스펙 요약, 스크립트에서 슬라이드 뼈대 만들기까지 공식 글에 적힌 쓰임을 옮기고, 크레딧처럼 아직 적혀 있지 않은 것을 따로 짚었다.", date: "2026-11-26", tag: "AI 디자인", min: 5, views: ["ai", "tool", "uiux"] },
   { slug: "canva-ai-controls-switch-off-generative", title: "캔바 설정에서 생성 AI를 끄면 숨는 도구와 끝까지 남는 두 개", desc: "캔바가 11월 19일 Free·Pro 계정에 생성 AI 전체 스위치와 라이브러리의 AI 생성물 줄이기 설정을 열었다. 꺼지는 것, 남는 것, 메타데이터 표시, 설정 위치를 보도 기준으로 나누고 직접 확인해 볼 항목을 적었다.", date: "2026-11-22", tag: "AI 디자인", min: 5, views: ["ai", "tool", "graphic"] },
   { slug: "adobe-max-2026-beta-sorted-for-designers", title: "베타 딱지가 일곱 개 넘게 붙은 어도비 MAX, 오늘 열어 볼 것과 2027년까지 기다릴 것", desc: "어도비가 11월 10일 MAX에서 Creative Agent를 Illustrator·InDesign으로 넓히고 Firefly Design 베타와 로컬 MCP 프리뷰를 내놓았다. 발표문의 정식·베타·비공개 베타 표시대로 항목을 나누고, 가격과 크레딧처럼 발표문에 없는 것도 따로 적었다.", date: "2026-11-19", tag: "AI 디자인", min: 6, views: ["ai", "tool", "graphic"] },

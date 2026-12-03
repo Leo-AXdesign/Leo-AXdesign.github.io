@@ -6,7 +6,101 @@
     <atom:link href="https://designrefs.com/en/rss.xml" rel="self" type="application/rss+xml" />
     <description>Notes from a designer in Korea: working with AI, putting style into words, collecting references and design communities. Translated from Korean.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 26 Nov 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>For teams that copy crit prompts out of Slack: Figma adds workspace scope for publishing templates and skills</title>
+      <link>https://designrefs.com/en/articles/figma-workspace-publish-templates-skills/</link>
+      <guid isPermaLink="true">https://designrefs.com/en/articles/figma-workspace-publish-templates-skills/</guid>
+      <pubDate>Thu, 03 Dec 2026 09:00:00 +0900</pubDate>
+      <category>AI Design</category>
+      <description>On November 30 Figma let Enterprise teams publish FigJam, Slides and Make templates and agent skills to a workspace. We compare it with team and organization publishing and list the setup steps and limits from Figma&#x27;s help pages.</description>
+      <content:encoded><![CDATA[    <p class="ptext">If you have ever scrolled back through a Slack channel before a design crit to find the prompt you used last time and copy it again, this entry is for you. Prompts for Figma&#x27;s agent multiply quickly: one for crit summaries, one for specs, one for accessibility checks. A release note dated November 30 widens how far you can share them.</p>
+    <p class="ptext">The entry is titled &quot;Publish templates and skills to a workspace.&quot; FigJam, Figma Slides and Figma Make templates, plus skills, can now go to a workspace. The note says it is &quot;rolling out to Enterprise plans today.&quot; It sits alongside the existing organization and team options and, in Figma&#x27;s words, gives more control over how internal resources are distributed across a business unit or department.</p>
+    <p class="art__note">We opened the release note and three help articles linked from it (FigJam templates, Make templates, custom skills). We did not open the Slides template article or any page defining a workspace, and we did not publish anything from an Enterprise account.</p>
+    <figure class="art__fig">
+      <img src="https://designrefs.com/articles/img/figma-workspace-publish-templates-skills-shot1.webp" alt="Figma release notes (source: https://www.figma.com/release-notes/, captured 2026-12-02)" loading="lazy" decoding="async" />
+      <figcaption>Figma release notes (source: https://www.figma.com/release-notes/, captured 2026-12-02)</figcaption>
+    </figure>
+    <h2 class="psub" id="s1">What the release note says</h2>
+    <div class="art__tablewrap"><table class="art__table">
+      <thead><tr><th>Item</th><th>Detail</th></tr></thead>
+      <tbody>
+        <tr><td>Date</td><td>November 30, 2026</td></tr>
+        <tr><td>Covers</td><td>FigJam, Slides and Make templates; skills</td></tr>
+        <tr><td>New scope</td><td>Workspace</td></tr>
+        <tr><td>Existing scopes</td><td>Team, organization</td></tr>
+        <tr><td>Plan</td><td>Enterprise (rolling out today)</td></tr>
+        <tr><td>Credits</td><td>Not mentioned</td></tr>
+        <tr><td>Who can publish</td><td>Roles not mentioned</td></tr>
+      </tbody>
+    </table></div>
+    <p class="art__note">Source: <a href="https://www.figma.com/release-notes/" target="_blank" rel="noopener">Figma Release Notes, 2026-11-30</a> (checked 2026-12-02)</p>
+    <p class="ptext">The note does not say which roles can publish. The help pages below fill in part of that, but we found nothing on whether workspace publishing needs a separate permission.</p>
+    <h2 class="psub" id="s2">A skill is a memo for the agent</h2>
+    <p class="ptext">The help article describes skills as a way to package a repeatable workflow into a reusable set of instructions for an AI agent. They are Markdown files that follow the Agent Skills specification, the same format used for skills in Claude Code.</p>
+    <p class="ptext">There are three ways to make one:</p>
+    <ul class="ptext-list">
+      <li>Ask the agent to write it from a description, a conversation or an existing file</li>
+      <li>Upload a Markdown file at Skills &gt; Add skill</li>
+      <li>Write it by hand at Skills &gt; Add skill &gt; Start from scratch with a name, description and instructions; the name becomes the slash command</li>
+    </ul>
+    <p class="ptext">You call a skill manually with a slash command in the prompt box. The help article&#x27;s example is <code>/design-crit</code>. The agent does not pick skills on its own, which Figma says ensures the skill is used at that step of the conversation. You can mention connectors in the same prompt.</p>
+    <p class="ptext">The article is candid about consistency. Results &quot;should very often be consistent,&quot; but the underlying models are non-deterministic, so they can vary.</p>
+    <div class="art__tablewrap"><table class="art__table">
+      <thead><tr><th>Limit</th><th>What the help page says</th></tr></thead>
+      <tbody>
+        <tr><td>File shape</td><td>One .md file; scripts/, references/ and assets/ folders are not supported</td></tr>
+        <tr><td>Several skills</td><td>If a prompt names more than one, only the first one used is invoked</td></tr>
+        <tr><td>Make</td><td>Standalone skill files only; after switching models mid-session, the next first prompt cannot invoke a skill</td></tr>
+        <tr><td>Delete vs. disable</td><td>Deleting a published skill removes it for everyone; disabling affects only your account</td></tr>
+      </tbody>
+    </table></div>
+    <p class="art__note">Source: <a href="https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma" target="_blank" rel="noopener">Figma Help Center: Create and manage custom skills in Figma</a> (checked 2026-12-02)</p>
+    <p class="ptext">Creating a skill needs edit access to the file, and once made it is available across all files. The listed plans are Starter, Professional, Education (not K-12), Organization, Government and Enterprise, but the agent is not available on Government plans, so skills cannot be used there. So the November 30 change is not the skills feature itself. It is the wider distribution scope on Enterprise.</p>
+    <h2 class="psub" id="s3">What three scopes change</h2>
+    <p class="ptext">The skills help page already mentions publishing internally to a team, a workspace or an organization. The release note says workspace publishing is rolling out on November 30. We could not tell which page was updated first, and this article treats the dated release note as the reference.</p>
+    <p class="ptext">The FigJam template page lists the scopes like this:</p>
+    <ul class="ptext-list">
+      <li>Organization: visible across the organization</li>
+      <li>Workspace: visible within a workspace (Enterprise)</li>
+      <li>Team: visible to members of the current team</li>
+    </ul>
+    <p class="ptext">The middle scope matters in large companies with several departments. A product design team&#x27;s crit template is of no use to marketing, but if every team builds its own, one template becomes six. With a workspace scope, a department shares one version without touching the others.</p>
+    <h2 class="psub" id="s4">Publishing steps and numbers</h2>
+    <p class="ptext">For Make templates, the help page lists these conditions:</p>
+    <ul class="ptext-list">
+      <li>Plans: Professional, Education (not K-12), Organization, Government, Enterprise</li>
+      <li>Permissions: a Full seat and edit access to the file</li>
+      <li>Scope: Organization and Enterprise plans choose the team or workspace where the file lives, or the whole organization; the page does not describe scope options for other plans</li>
+    </ul>
+    <p class="ptext">Publishing takes six steps: Share &gt; Publish template, name and description (plus scope), thumbnail (a file snapshot is used if you skip it), then a guidelines page, then Publish. What you write there is reflected in a <code>guidelines.md</code> file, so the template doubles as instructions for people and for the agent.</p>
+    <p class="ptext">Editing a published template updates it at once, but copies people already made are unaffected. Unpublishing removes it from the Resources section and from suggestions when creating Make files; existing copies stay.</p>
+    <p class="ptext">For FigJam, publishing works on any paid plan, and Professional plans can publish up to five templates per team. Members with &quot;can edit&quot; access can publish. On Organization and Enterprise plans, admins can switch off the Template publishing toggle in admin settings.</p>
+    <p class="art__note">Sources: <a href="https://help.figma.com/hc/en-us/articles/34716344138519" target="_blank" rel="noopener">Figma Help Center: Publish Make templates</a>, <a href="https://help.figma.com/hc/en-us/articles/13590681087127" target="_blank" rel="noopener">Figma Help Center: Publish FigJam templates</a> (checked 2026-12-02)</p>
+    <h2 class="psub" id="s5">What to turn into a skill first</h2>
+    <p class="ptext">If you are not on Enterprise, the same question applies at team scope: which prompts deserve a skill. A reasonable start is any prompt you have pasted three or more times in the past month. After <a href="https://designrefs.com/articles/figma-agent-figjam-slides-ga-board-to-deck/">the agent came to FigJam and Slides</a>, candidates include:</p>
+    <ul class="ptext-list">
+      <li>A meeting summary prompt that splits a discussion into decisions, next steps, open questions and board comments</li>
+      <li>A crit-prep prompt that reads past feedback and the agreed direction first</li>
+      <li>A request that splits a script into slides, one message per slide</li>
+    </ul>
+    <p class="ptext">Save each as a single Markdown file with a name like <code>/design-crit</code>. These three come from uses described in Figma&#x27;s own posts; we have not seen them tested as skills. Given the consistency caveat, run each on the same meeting notes two or three times before widening the scope.</p>
+    <p class="ptext">Start with a narrow scope, then move to workspace or organization once the edits stop. Because deleting a published skill removes it for everyone, name and describe it clearly from the start.</p>
+    <h2 class="psub" id="s6">What is still unclear</h2>
+    <ul class="ptext-list">
+      <li>Credits: the release note says nothing, so we cannot tell whether calling a skill uses credits</li>
+      <li>Who can publish to a workspace: not stated</li>
+      <li>Other plans: nothing on whether this scope will open beyond Enterprise</li>
+      <li>Help page timing: the skills page already mentions workspaces while the release note says rolling out today; we could not resolve the gap</li>
+    </ul>
+    <p class="art__note">Sources</p>
+    <ul class="ptext-list">
+      <li><a href="https://www.figma.com/release-notes/" target="_blank" rel="noopener">Figma Release Notes: Publish templates and skills to a workspace (2026-11-30)</a></li>
+      <li><a href="https://help.figma.com/hc/en-us/articles/40283639496599-Create-and-manage-custom-skills-in-Figma" target="_blank" rel="noopener">Figma Help Center: Create and manage custom skills in Figma</a></li>
+      <li><a href="https://help.figma.com/hc/en-us/articles/34716344138519" target="_blank" rel="noopener">Figma Help Center: Publish Make templates</a></li>
+      <li><a href="https://help.figma.com/hc/en-us/articles/13590681087127" target="_blank" rel="noopener">Figma Help Center: Publish FigJam templates</a></li>
+    </ul>]]></content:encoded>
+    </item>
     <item>
       <title>From a pile of stickies to a spec, from a spec to a first deck: Figma&#x27;s agent moves into FigJam and Slides</title>
       <link>https://designrefs.com/en/articles/figma-agent-figjam-slides-ga-board-to-deck/</link>
