@@ -46,15 +46,15 @@ TEXT = [
      f'<meta name="description" content="{len(D.sites)} design reference sites in one place, each with a one-line description: UI/UX, graphic, color, fonts, mockups, design systems, tools and AI. Curated from Korea." />'),
     ('<meta property="og:title" content="디자인 허브 — 디자인 레퍼런스 주소모음" />',
      '<meta property="og:title" content="Design Hub — Design Reference Directory" />'),
-    ('<meta property="og:description" content="디자이너를 위한 레퍼런스 사이트 모음. 스타일 사전, 2026 트렌드, 용어 사전까지." />',
-     '<meta property="og:description" content="Reference sites for designers, plus a style guide, 2026 trends and a design glossary." />'),
+    ('<meta property="og:description" content="디자이너를 위한 레퍼런스 사이트 모음. 스타일 사전, 2027 트렌드, 용어 사전까지." />',
+     '<meta property="og:description" content="Reference sites for designers, plus a style guide, 2027 trends and a design glossary." />'),
     ('<meta property="og:url" content="https://designrefs.com/" />', f'<meta property="og:url" content="{EN_URL}" />'),
     ('href="favicon.ico"', 'href="../favicon.ico"'),
     ('href="favicon.svg"', 'href="../favicon.svg"'),
     ('href="css/style.css"', 'href="../css/style.css"'),
     ('<link rel="canonical" href="https://designrefs.com/" />', f'<link rel="canonical" href="{EN_URL}" />'),
-    ('<meta name="keywords" content="디자인 레퍼런스, 디자인 사이트 모음, UI UX 레퍼런스, 그래픽 디자인, 컬러 팔레트, 무료 폰트, 디자인 외주, 디자이너 채용, AI 디자인 툴, 디자인 용어, 디자인 스타일, 2026 디자인 트렌드" />',
-     '<meta name="keywords" content="design references, design resources, UI UX inspiration, graphic design, color palettes, free fonts, mockups, design systems, AI design tools, design glossary, design styles, 2026 design trends, Korean design" />'),
+    ('<meta name="keywords" content="디자인 레퍼런스, 디자인 사이트 모음, UI UX 레퍼런스, 그래픽 디자인, 컬러 팔레트, 무료 폰트, 디자인 외주, 디자이너 채용, AI 디자인 툴, 디자인 용어, 디자인 스타일, 2027 디자인 트렌드" />',
+     '<meta name="keywords" content="design references, design resources, UI UX inspiration, graphic design, color palettes, free fonts, mockups, design systems, AI design tools, design glossary, design styles, 2027 design trends, Korean design" />'),
     # 머리글
     ('<a class="top__lang" href="/en/" hreflang="en" lang="en" title="English">EN</a>',
      '<a class="top__lang" href="/" hreflang="ko" lang="ko" title="한국어">KO</a>'),
@@ -92,7 +92,7 @@ FOOTER_RE = re.compile(r'<footer class="footer">.*?</footer>', re.S)
 footer_links = "".join(f'<a href="#{c["id"]}">{e(cat_en.get(c["id"], c["label"]))}</a>' for c in D.cats)
 FOOTER = f"""<footer class="footer">
     <div class="wrap">
-      <nav class="footer__nav"><div class="footer__navgroup">{footer_links}</div><div class="footer__navgroup"><a href="{SITE}en/articles/">Articles</a><a href="#styles">Style Guide</a><a href="#trends">2026 Trends</a><a href="#glossary">Glossary</a></div></nav>
+      <nav class="footer__nav"><div class="footer__navgroup">{footer_links}</div><div class="footer__navgroup"><a href="{SITE}en/articles/">Articles</a><a href="#styles">Style Guide</a><a href="#trends">2027 Trends</a><a href="#glossary">Glossary</a></div></nav>
     </div>
     <div class="wrap footer__inner">
       <span>Copyright 2026. Design Hub. all rights reserved.</span>
@@ -114,7 +114,7 @@ jsonld = {
         {"@type": "WebSite", "@id": f"{EN_URL}#website", "url": EN_URL, "name": "Design Hub",
          "alternateName": "디자인 허브",
          "description": f"A directory of {len(D.sites)} reference sites for designers in {len(D.cats)} categories, "
-                        f"with a style guide of {len(D.styles)} movements, 2026 trends and a glossary of {len(D.terms)} terms.",
+                        f"with a style guide of {len(D.styles)} movements, 2027 trends and a glossary of {len(D.terms)} terms.",
          "inLanguage": "en"},
         {"@type": "CollectionPage", "@id": f"{EN_URL}#page", "url": EN_URL,
          "name": "Design Hub — Design Reference Directory", "inLanguage": "en",
@@ -131,7 +131,7 @@ parts = ["  <noscript>", '    <div class="wrap noscript-seo">',
          f"      <p>A curated directory of {len(D.sites)} design sites in {len(D.cats)} categories, each with a one-line "
          f"description: UI/UX references, graphic design, color palettes, fonts, icons and mockups, design systems, "
          f"design tools, freelance and job boards, and AI design tools. Also a style guide of {len(D.styles)} movements, "
-         f"{len(D.trends)} design trends for 2026 and a glossary of {len(D.terms)} design, print and UI/UX terms.</p>"]
+         f"{len(D.trends)} design trends for 2027 and a glossary of {len(D.terms)} design, print and UI/UX terms.</p>"]
 for c in D.cats:
     cs = [s for s in D.sites if s.get("cat") == c["id"]]
     if not cs:

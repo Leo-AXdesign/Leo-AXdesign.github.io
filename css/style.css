@@ -362,6 +362,15 @@ mark { background: none; color: inherit; text-decoration: underline; text-underl
 .srow__links a { font-size: 12px; font-weight: 500; color: var(--ink-2); }
 .srow__links a:hover { color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
 .srow__try { align-self: flex-start; margin-top: 8px; font-size: 12px; font-weight: 600; color: var(--ink); text-decoration: underline; text-underline-offset: 3px; }
+/* 'AI에게 시킬 때' 한 줄 (스타일 사전 · 트렌드, 메인 화면과 정적 페이지 공통) */
+.aiprompt { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4px 12px; align-items: center; margin: 4px 0 0; padding: 8px 12px 10px; border-radius: 6px; background: var(--field); }
+.aiprompt__label { grid-column: 1; grid-row: 1; font-size: 11px; font-weight: 600; color: var(--ink-3); }
+.aiprompt__text { grid-column: 1 / -1; grid-row: 2; font-size: 12.5px; line-height: 1.6; color: var(--ink-body); user-select: all; }
+.srow > .aiprompt { grid-column: 2 / -1; margin: -8px 0 0; }   /* 메인 화면: 썸네일 옆 전체 폭으로 */
+.aiprompt__copy { grid-column: 2; grid-row: 1; padding: 3px 9px; border: 1px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink-2); font: inherit; font-size: 11.5px; font-weight: 500; white-space: nowrap; cursor: pointer; }
+.aiprompt__copy:hover { border-color: var(--ink); color: var(--ink); }
+.aiprompt__copy:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
+.plist .aiprompt { margin-top: 8px; }
 .sources { display: flex; flex-wrap: wrap; gap: 6px 18px; align-items: baseline; padding: 20px 0 0; font-size: 12.5px; }
 .sources__label { color: var(--ink-3); }
 .sources__link { color: var(--ink-2); }
@@ -807,6 +816,8 @@ body.drawer-open { overflow: hidden; }
   .srow--style .srow__thumbwrap, .srow--style .srow__thumb, .srow--trend .srow__thumbwrap, .srow--trend .srow__thumb { width: 96px; height: 72px; }
   .srow--style .srow__thumbwrap.is-text::after { left: 8px; right: 8px; bottom: 6px; font-size: 10px; }
   .srow--style .srow__body, .srow--style .srow__links, .srow--trend .srow__body, .srow--trend .srow__links { grid-column: 1 / -1; }
+  .srow > .aiprompt { grid-column: 1 / -1; margin: 2px 0 0; }
+  .aiprompt__copy { padding: 6px 12px; font-size: 12px; }   /* 손가락으로 누르기 쉽게 */
   .srow__era { padding-top: 0; }
   .srow__links { padding-top: 4px; }
   .grow { grid-template-columns: 1fr; gap: 4px; }

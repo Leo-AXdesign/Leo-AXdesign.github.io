@@ -62,14 +62,14 @@
     all:       { id: 'all', label: 'All' },
     bookmarks: { id: 'bookmarks', label: 'Bookmarks', desc: 'Bookmarks saved in this browser' },
     styles:    { id: 'styles', label: 'Style Guide', desc: 'Major graphic design styles and movements. Click a name to open Pinterest references.' },
-    trends:    { id: 'trends', label: '2026 Trends', desc: '2026 reports and continuing design directions · Reviewed Nov 4' },
+    trends:    { id: 'trends', label: '2027 Trends', desc: '2027 reports and continuing design directions · Reviewed Dec 11' },
     glossary:  { id: 'glossary', label: 'Glossary', desc: 'Everyday terms in design, print and UI/UX work, with the Korean term used in Korean studios' },
     articles:  { id: 'articles', label: 'Articles', desc: 'Notes from designing, translated from Korean' },
   } : {
     all:       { id: 'all', label: '전체' },
     bookmarks: { id: 'bookmarks', label: '즐겨찾기', desc: '이 브라우저에 저장된 즐겨찾기' },
     styles:    { id: 'styles', label: '스타일 사전', desc: '유명 그래픽 디자인 양식과 흐름. 이름을 누르면 핀터레스트 레퍼런스가 열립니다.' },
-    trends:    { id: 'trends', label: '2026 트렌드', desc: '2026 공식 리포트와 지속 흐름 · 11월 4일 확인' },
+    trends:    { id: 'trends', label: '2027 트렌드', desc: '2027 공식 리포트와 지속 흐름 · 12월 11일 확인' },
     glossary:  { id: 'glossary', label: '용어 사전', desc: '디자인 · 편집/인쇄 · UI/UX 구축 시 자주 쓰는 용어' },
     articles:  { id: 'articles', label: '읽을거리', desc: '디자인하면서 생각한 것들' },
   };
@@ -94,13 +94,13 @@
       if (!e) return;
       x.ko = x.name;
       x.name = x.en;
-      [x.era, x.desc, x.traits, x.people] = e;
+      [x.era, x.desc, x.traits, x.people, x.prompt] = e;
     });
     TRENDS.forEach(x => {
       const e = TRENDS_EN[x.name];
       if (!e) return;
       x.ko = x.name;
-      [x.name, x.area, x.desc] = e;
+      [x.name, x.area, x.desc, x.prompt] = e;
     });
     GLOSSARY.forEach(x => {
       const e = GLOSSARY_EN[x.term];
@@ -369,6 +369,12 @@
     return LANG !== 'en' && LAB_SLUGS.has(slug) ? `<a class="srow__try" href="/lab/#${slug}">내 사진으로 해 보기</a>` : '';
   }
 
+  // 'AI에게 시킬 때' 한 줄과 복사 버튼. 정적 페이지(tools/build-pages.py 의 prompt_line)와 같은 마크업입니다
+  function promptLine(x) {
+    if (!x.prompt) return '';
+    return `<span class="aiprompt"><span class="aiprompt__label">${T('AI에게 시킬 때', 'Prompt for AI')}</span><span class="aiprompt__text">${escapeHtml(x.prompt)}</span><button type="button" class="aiprompt__copy" data-done="${T('복사됨', 'Copied')}">${T('복사', 'Copy')}</button></span>`;
+  }
+
   function renderStyleRow(x) {
     return `
       <div class="srow srow--style">
@@ -388,6 +394,7 @@
           <a href="${imgUrl(x.en + ' graphic design')}" target="_blank" rel="noopener noreferrer">${T('이미지', 'Images')}</a>
           ${x.wiki ? `<a href="${escapeHtml(x.wiki)}" target="_blank" rel="noopener noreferrer">Wiki</a>` : ''}
         </span>
+        ${promptLine(x)}
       </div>`;
   }
 
@@ -397,13 +404,14 @@
         ${styleThumb(x)}
         <span class="srow__main">
           <a class="srow__name" href="${pinUrl(x.q)}" target="_blank" rel="noopener noreferrer">${highlight(x.name, state.query)}</a>
-          <span class="srow__en">${escapeHtml(x.area)} · ${x.kind === 'report' ? T('공식 리포트·발표', 'Report / announcement') : T('지속 흐름', 'Continuing direction')}</span>
+          <span class="srow__en">${escapeHtml(x.area)} · ${x.kind === 'report' ? T('2027 리포트·발표', '2027 report / announcement') : x.kind === 'prev' ? T('2026 리포트', '2026 report') : T('지속 흐름', 'Continuing direction')}</span>
         </span>
         <span class="srow__body"><p class="srow__desc">${highlight(x.desc, state.query)}</p></span>
         <span class="srow__links">
           <a href="${pinUrl(x.q)}" target="_blank" rel="noopener noreferrer">Pinterest</a>
           ${x.link ? `<a href="${escapeHtml(x.link)}" target="_blank" rel="noopener noreferrer">${T('자세히', 'More')}</a>` : ''}
         </span>
+        ${promptLine(x)}
       </div>`;
   }
 
@@ -472,12 +480,13 @@
   }
 
   function renderIllustrationNote() {
-    return `<p class="insight-note">${T('썸네일은 각 양식과 흐름의 특징을 설명하기 위해 AI(GPT Image 2.5)로 만든 예시 일러스트입니다. 실제 작품이나 제품 화면이 아닙니다.', 'Thumbnails are AI-generated illustrations (GPT Image 2.5) made to explain visual characteristics, not historical artworks or product screenshots.')}</p>`;
+    return `<p class="insight-note">${T('썸네일은 각 양식과 흐름의 특징을 설명하기 위해 AI(GPT Image)로 만든 예시 일러스트입니다. 실제 작품이나 제품 화면이 아닙니다.', 'Thumbnails are AI-generated illustrations (GPT Image) made to explain visual characteristics, not historical artworks or product screenshots.')}</p>
+      <p class="insight-note">${T('‘AI에게 시킬 때’는 양식 이름 대신 재료를 풀어 쓴 예시 문장입니다. 만들려는 주제 뒤에 붙여 쓰고, 도구에 따라 결과가 다르니 색과 재료는 바꿔 가며 써 보세요.', '“Prompt for AI” lines are example sentences that spell out the ingredients instead of the style name. Add one after your subject, and adjust colors and materials, since results vary by tool.')}</p>`;
   }
 
   function renderTrendSources() {
     return `${renderIllustrationNote()}
-      <p class="insight-note">${T('연간 리포트의 전망과 계속 쓰이는 표현을 함께 정리했습니다. 인기 순위가 아니며, 적용 조언은 디자인 허브의 편집 의견입니다.', 'Annual forecasts sit alongside continuing design approaches. This is not a popularity ranking; application advice is our editorial interpretation.')}</p>
+      <p class="insight-note">${T('2027 리포트와 계속 쓰이는 표현을 함께 정리했습니다. Adobe의 2027 리포트는 아직 나오지 않아 2026 항목을 남겨 두었고, Pinterest는 2027에 다시 나오지 않은 2026 항목만 남겼습니다. 인기 순위가 아니며, 적용 조언은 디자인 허브의 편집 의견입니다.', '2027 forecasts sit alongside continuing design approaches. Adobe has not published its 2027 report yet, so its 2026 entries remain; for Pinterest, only the 2026 entries that did not return in 2027 are kept. This is not a popularity ranking; application advice is our editorial interpretation.')}</p>
       <div class="sources">
         <span class="sources__label">${T('참고 리포트', 'Sources')}</span>
         ${TREND_SOURCES.map(t => `<a class="sources__link" href="${escapeHtml(t.url)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(t.desc)}">${escapeHtml(t.name)} ↗</a>`).join('')}
@@ -653,6 +662,20 @@
         els.search.focus();
         els.search.select();
       }
+    });
+
+    // 'AI에게 시킬 때' 복사 버튼
+    els.content.addEventListener('click', e => {
+      const btn = e.target.closest('.aiprompt__copy');
+      if (!btn || !navigator.clipboard) return;
+      const text = btn.parentNode.querySelector('.aiprompt__text').textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const label = btn.dataset.label || (btn.dataset.label = btn.textContent);
+        btn.textContent = btn.dataset.done;
+        clearTimeout(btn._t);
+        btn._t = setTimeout(() => { btn.textContent = label; }, 1500);
+        track('copy_prompt', { item_name: btn.closest('.srow').querySelector('.srow__name').textContent });
+      }, () => { /* 복사 권한이 없으면 그대로 둡니다. 문장은 드래그해서 복사할 수 있습니다 */ });
     });
 
     els.content.addEventListener('click', e => {

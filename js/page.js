@@ -16,6 +16,20 @@
     document.querySelectorAll('[data-bm-count]').forEach(el => { el.textContent = n; });
   } catch (e) { /* 저장소를 못 쓰는 환경이면 0 으로 둡니다 */ }
 
+  /* ---------- 'AI에게 시킬 때' 복사 버튼 (스타일 사전 · 트렌드) ---------- */
+  document.addEventListener('click', e => {
+    const btn = e.target.closest('.aiprompt__copy');
+    if (!btn || !navigator.clipboard) return;
+    const text = btn.parentNode.querySelector('.aiprompt__text').textContent;
+    navigator.clipboard.writeText(text).then(() => {
+      const label = btn.dataset.label || (btn.dataset.label = btn.textContent);
+      btn.textContent = btn.dataset.done;
+      clearTimeout(btn._t);
+      btn._t = setTimeout(() => { btn.textContent = label; }, 1500);
+      try { if (typeof gtag === 'function') gtag('event', 'copy_prompt', { item_name: btn.closest('li').querySelector('.plist__name').textContent }); } catch (err) { /* 무시 */ }
+    }, () => { /* 복사 권한이 없으면 그대로 둡니다. 문장은 드래그해서 복사할 수 있습니다 */ });
+  });
+
   function load(k) { try { return localStorage.getItem(k); } catch (e) { return null; } }
   function save(k, v) { try { localStorage.setItem(k, v); } catch (e) { /* 무시 */ } }
 

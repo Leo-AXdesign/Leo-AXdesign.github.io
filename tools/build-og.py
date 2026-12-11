@@ -75,7 +75,7 @@ HOME = """<!doctype html><html lang="ko"><head><meta charset="utf-8">
 </style></head><body><div class="card">
   <div class="logo">d<span class="dot">.</span></div>
   <div class="name">DESIGN HUB<span class="dot">.</span></div>
-  <div class="desc">디자이너를 위한 레퍼런스 사이트 {count}개 · 스타일 사전 · 2026 트렌드 · 용어 사전</div>
+  <div class="desc">디자이너를 위한 레퍼런스 사이트 {count}개 · 스타일 사전 · 2027 트렌드 · 용어 사전</div>
   <div class="chips"><span>UI/UX</span><span>그래픽 · 브랜딩</span><span>컬러</span><span>타이포</span><span>에셋</span><span>개발</span><span>외주</span><span>채용</span><span>AI</span></div>
 </div></body></html>"""
 
