@@ -1,0 +1,402 @@
+{
+ "updated": "2026-12-14T21:05:09.981067+09:00",
+ "since": "2026-12-07T21:05:09.981067+09:00",
+ "report": [
+  "사람인: 건너뜀 (키 없음)",
+  "Remotive: 0건 중 0건",
+  "We Work Remotely: 12건 중 12건",
+  "Remote OK: 2건 중 2건",
+  "Himalayas: 1건 중 1건",
+  "Jobicy: 29건 중 29건"
+ ],
+ "kr": [],
+ "global": [
+  {
+   "source": "Himalayas",
+   "title": "Conversational Designer (Agentforce)",
+   "company": "Multiplica",
+   "url": "https://himalayas.app/companies/multiplica/jobs/conversational-designer-agentforce?utm_source=api",
+   "posted": "2026-12-14T20:14:32+09:00",
+   "location": "Mexico",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Product Designer",
+   "company": "Gather AI",
+   "url": "https://jobicy.com/jobs/162056-product-designer-3",
+   "posted": "2026-12-14T12:23:08+09:00",
+   "location": "USA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Content Designer | LATAM",
+   "company": "Fueled",
+   "url": "https://jobicy.com/jobs/155227-content-designer-latam",
+   "posted": "2026-12-14T12:20:17+09:00",
+   "location": "LATAM",
+   "deadline": ""
+  },
+  {
+   "source": "We Work Remotely",
+   "title": "Software-Architect / System-Designer (100% Remote)",
+   "company": "Powerprozesse",
+   "url": "https://weworkremotely.com/remote-jobs/powerprozesse-software-architect-system-designer-100-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "posted": "2026-12-14T09:40:08+09:00",
+   "location": "EMEA Only",
+   "deadline": ""
+  },
+  {
+   "source": "We Work Remotely",
+   "title": "Product Designer, Terminal",
+   "company": "Stripe",
+   "url": "https://weworkremotely.com/remote-jobs/stripe-product-designer-terminal?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "posted": "2026-12-14T03:33:13+09:00",
+   "location": "Anywhere in the World",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Brand Designer",
+   "company": "Solidgate",
+   "url": "https://jobicy.com/jobs/168722-brand-designer-2",
+   "posted": "2026-12-13T19:37:19+09:00",
+   "location": "Poland, Ukraine",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Senior Product Designer",
+   "company": "dscout",
+   "url": "https://jobicy.com/jobs/161508-senior-product-designer-20",
+   "posted": "2026-12-13T12:29:50+09:00",
+   "location": "USA",
+   "deadline": ""
+  },
+  {
+   "source": "We Work Remotely",
+   "title": "Product Designer, Growth",
+   "company": "Anthropic",
+   "url": "https://weworkremotely.com/remote-jobs/anthropic-product-designer-growth?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "posted": "2026-12-13T03:33:01+09:00",
+   "location": "Anywhere in the World",
+   "deadline": ""
+  },
+  {
+   "source": "We Work Remotely",
+   "title": "Senior Product Designer - Personal Banking",
+   "company": "Mercury",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-personal-banking?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "posted": "2026-12-13T03:32:55+09:00",
+   "location": "Anywhere in the World",
+   "deadline": ""
+  },
+  {
+   "source": "We Work Remotely",
+   "title": "Senior Product Designer",
+   "company": "Cortex",
+   "url": "https://weworkremotely.com/remote-jobs/cortex-senior-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "posted": "2026-12-12T17:40:09+09:00",
+   "location": "USA Only",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Live Ops Game Designer",
+   "company": "HyperHug",
+   "url": "https://jobicy.com/jobs/161363-live-ops-game-designer",
+   "posted": "2026-12-12T12:47:54+09:00",
+   "location": "Cyprus",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Freelance Product and Brand Designers – Join Our Network",
+   "company": "Instrument",
+   "url": "https://jobicy.com/jobs/152896-freelance-product-and-brand-designers-join-our-network",
+   "posted": "2026-12-12T12:45:22+09:00",
+   "location": "USA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Senior Product Designer",
+   "company": "Tremendous",
+   "url": "https://jobicy.com/jobs/152864-senior-product-designer-9",
+   "posted": "2026-12-12T12:44:28+09:00",
+   "location": "Canada, Mexico, USA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Director, Product Design - E-commerce",
+   "company": "Babylist",
+   "url": "https://jobicy.com/jobs/168470-director-product-design-e-commerce",
+   "posted": "2026-12-11T18:37:39+09:00",
+   "location": "USA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Senior Product Designer",
+   "company": "Branch",
+   "url": "https://jobicy.com/jobs/168443-senior-product-designer-24",
+   "posted": "2026-12-11T17:20:05+09:00",
+   "location": "USA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Senior Creative Director",
+   "company": "Vonage",
+   "url": "https://jobicy.com/jobs/168414-senior-creative-director",
+   "posted": "2026-12-11T13:31:51+09:00",
+   "location": "Poland",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Graphic Artist",
+   "company": "Fresh Prints",
+   "url": "https://jobicy.com/jobs/161026-graphic-artist",
+   "posted": "2026-12-11T12:22:42+09:00",
+   "location": "Philippines",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Rich Media Designer",
+   "company": "CRAFTSMAN+",
+   "url": "https://jobicy.com/jobs/160790-rich-media-designer",
+   "posted": "2026-12-11T12:22:05+09:00",
+   "location": "Argentina",
+   "deadline": ""
+  },
+  {
+   "source": "We Work Remotely",
+   "title": "Senior Product Designer",
+   "company": "Greenlight",
+   "url": "https://weworkremotely.com/remote-jobs/greenlight-senior-product-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "posted": "2026-12-11T05:20:23+09:00",
+   "location": "USA Only",
+   "deadline": ""
+  },
+  {
+   "source": "Remote OK",
+   "title": "Senior Design Engineer",
+   "company": "Coder Technologies Inc.",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-design-engineer-coder-technologies-inc-1138851",
+   "posted": "2026-12-11T00:20:17+09:00",
+   "location": "US Only",
+   "deadline": ""
+  },
+  {
+   "source": "We Work Remotely",
+   "title": "Senior Service Designer - 12 week contract",
+   "company": "NECSWS",
+   "url": "https://weworkremotely.com/remote-jobs/necsws-senior-service-designer-12-week-contract?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "posted": "2026-12-09T22:20:29+09:00",
+   "location": "UK Only",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Principal UX Designer",
+   "company": "Scopely",
+   "url": "https://jobicy.com/jobs/168235-principal-ux-designer-2",
+   "posted": "2026-12-09T21:51:21+09:00",
+   "location": "Canada, USA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Lead UI Designer",
+   "company": "Scopely",
+   "url": "https://jobicy.com/jobs/168226-lead-ui-designer",
+   "posted": "2026-12-09T21:51:01+09:00",
+   "location": "Canada, USA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Senior Product Designer",
+   "company": "Teleport",
+   "url": "https://jobicy.com/jobs/168159-senior-product-designer-23",
+   "posted": "2026-12-09T19:26:43+09:00",
+   "location": "USA",
+   "deadline": ""
+  },
+  {
+   "source": "We Work Remotely",
+   "title": "Senior Product Designer - Invoicing",
+   "company": "Mercury",
+   "url": "https://weworkremotely.com/remote-jobs/mercury-senior-product-designer-invoicing?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "posted": "2026-12-09T15:02:01+09:00",
+   "location": "Anywhere in the World",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Principal UX Engineer, Ads",
+   "company": "Reddit",
+   "url": "https://jobicy.com/jobs/159806-principal-ux-engineer-ads",
+   "posted": "2026-12-09T12:26:45+09:00",
+   "location": "USA",
+   "deadline": ""
+  },
+  {
+   "source": "Remote OK",
+   "title": "Head of Design Growth",
+   "company": "Owner.com",
+   "url": "https://remoteOK.com/remote-jobs/remote-head-of-design-growth-owner-com-1138785",
+   "posted": "2026-12-09T09:00:11+09:00",
+   "location": "San Francisco",
+   "deadline": ""
+  },
+  {
+   "source": "We Work Remotely",
+   "title": "Staff Motion Designer, Design Innovation",
+   "company": "Pinterest",
+   "url": "https://weworkremotely.com/remote-jobs/pinterest-staff-motion-designer-design-innovation?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "posted": "2026-12-09T03:30:46+09:00",
+   "location": "Anywhere in the World",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "AI Native Website Developer & Designer",
+   "company": "Foundry for Good",
+   "url": "https://jobicy.com/jobs/168069-ai-native-website-developer-designer",
+   "posted": "2026-12-08T21:18:57+09:00",
+   "location": "Philippines",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Product Designer",
+   "company": "Foundry for Good",
+   "url": "https://jobicy.com/jobs/168065-product-designer-9",
+   "posted": "2026-12-08T21:18:49+09:00",
+   "location": "Philippines",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Graphic Designer (In-House)",
+   "company": "Foundry for Good",
+   "url": "https://jobicy.com/jobs/168060-graphic-designer-in-house",
+   "posted": "2026-12-08T21:17:59+09:00",
+   "location": "Philippines",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Art Director, Healthcare Advertising",
+   "company": "Precision Medicine Group",
+   "url": "https://jobicy.com/jobs/167997-art-director-healthcare-advertising",
+   "posted": "2026-12-08T15:11:56+09:00",
+   "location": "USA",
+   "deadline": ""
+  },
+  {
+   "source": "We Work Remotely",
+   "title": "Director of Product Design",
+   "company": "Dropbox",
+   "url": "https://weworkremotely.com/remote-jobs/dropbox-director-of-product-design?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "posted": "2026-12-08T15:02:38+09:00",
+   "location": "Anywhere in the World",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Visual Designer",
+   "company": "Canonical",
+   "url": "https://jobicy.com/jobs/159605-visual-designer",
+   "posted": "2026-12-08T12:07:06+09:00",
+   "location": "EMEA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "UX Designer - Infrastructure",
+   "company": "Canonical",
+   "url": "https://jobicy.com/jobs/159604-ux-designer-infrastructure",
+   "posted": "2026-12-08T12:07:04+09:00",
+   "location": "EMEA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "UX Designer - Developer experience",
+   "company": "Canonical",
+   "url": "https://jobicy.com/jobs/159603-ux-designer-developer-experience",
+   "posted": "2026-12-08T12:07:02+09:00",
+   "location": "EMEA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Staff Design Engineer - Cloud Networking UX",
+   "company": "Canonical",
+   "url": "https://jobicy.com/jobs/159592-staff-design-engineer-cloud-networking-ux",
+   "posted": "2026-12-08T12:06:41+09:00",
+   "location": "EMEA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "UX Designer - Design systems",
+   "company": "Canonical",
+   "url": "https://jobicy.com/jobs/159602-ux-designer-design-systems",
+   "posted": "2026-12-08T12:06:33+09:00",
+   "location": "EMEA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "AI Creative Technologist",
+   "company": "Superside",
+   "url": "https://jobicy.com/jobs/159522-ai-creative-technologist",
+   "posted": "2026-12-08T12:04:52+09:00",
+   "location": "EMEA",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Senior Marketing Designer",
+   "company": "TrustedHousesitters",
+   "url": "https://jobicy.com/jobs/154762-senior-marketing-designer",
+   "posted": "2026-12-08T12:04:06+09:00",
+   "location": "UK",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Freelance Brand Designer",
+   "company": "TripActions",
+   "url": "https://jobicy.com/jobs/154800-freelance-brand-designer-2",
+   "posted": "2026-12-08T12:03:47+09:00",
+   "location": "USA",
+   "deadline": ""
+  },
+  {
+   "source": "We Work Remotely",
+   "title": "ICT Designer, Remote (US)",
+   "company": "AECOM",
+   "url": "https://weworkremotely.com/remote-jobs/aecom-ict-designer-remote-us?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "posted": "2026-12-08T03:00:20+09:00",
+   "location": "USA Only",
+   "deadline": ""
+  },
+  {
+   "source": "Jobicy",
+   "title": "Intermediate Graphic Designer",
+   "company": "Kaseya",
+   "url": "https://jobicy.com/jobs/167955-intermediate-graphic-designer-2",
+   "posted": "2026-12-08T01:05:26+09:00",
+   "location": "Canada",
+   "deadline": ""
+  }
+ ]
+}
