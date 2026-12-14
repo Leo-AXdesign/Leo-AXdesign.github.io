@@ -37,9 +37,9 @@ SEP = '<hr class="nav__sep" />'
 
 LABELS = {
     "ko": {"all": "전체", "bookmarks": "즐겨찾기", "articles": "읽을거리", "styles": "스타일 사전",
-           "trends": "2027 트렌드", "glossary": "용어 사전"},
+           "trends": "2027 트렌드", "trends-2026": "2026 트렌드", "glossary": "용어 사전"},
     "en": {"all": "All", "bookmarks": "Bookmarks", "articles": "Articles", "styles": "Style Guide",
-           "trends": "2027 Trends", "glossary": "Glossary"},
+           "trends": "2027 Trends", "trends-2026": "2026 Trends", "glossary": "Glossary"},
 }
 
 
@@ -66,6 +66,7 @@ def menu(active="", lang="ko"):
         parts.append(_item("articles", L["articles"], len(posts), active, app("articles")))
     parts.append(_item("styles", L["styles"], len(D.styles), active, app("styles")))
     parts.append(_item("trends", L["trends"], len(D.trends), active, app("trends")))
+    parts.append(_item("trends-2026", L["trends-2026"], len(D.trends_2026), active, app("trends-2026")))
     parts.append(_item("glossary", L["glossary"], len(D.terms), active, app("glossary")))
     parts.append(SEP)
     if lang != "en":
@@ -87,7 +88,8 @@ def footer_links(lang="ko"):
         cats = "".join(f'<a href="{SITE}en/#{c["id"]}">{e(D.cat_en.get(c["id"], c["label"]))}</a>'
                        for c in D.cats if n.get(c["id"]))
         ins = (f'<a href="{SITE}en/articles/">Articles</a><a href="{SITE}en/#styles">Style Guide</a>'
-               f'<a href="{SITE}en/#trends">2027 Trends</a><a href="{SITE}en/#glossary">Glossary</a>')
+               f'<a href="{SITE}en/#trends">2027 Trends</a><a href="{SITE}en/#trends-2026">2026 Trends</a>'
+               f'<a href="{SITE}en/#glossary">Glossary</a>')
         return ('    <div class="wrap">\n'
                 f'      <nav class="footer__nav"><div class="footer__navgroup">{cats}</div>'
                 f'<div class="footer__navgroup">{ins}</div></nav>\n'
@@ -95,7 +97,8 @@ def footer_links(lang="ko"):
     cats = "".join(f'<a href="{SITE}{D.CAT_SLUG[c["id"]]}/">{e(c["label"])}</a>'
                    for c in D.cats if D.CAT_SLUG.get(c["id"]) and n.get(c["id"]))
     ins = (f'<a href="{SITE}articles/">읽을거리</a><a href="{SITE}styles/">스타일 사전</a>'
-           f'<a href="{SITE}trends/">2027 트렌드</a><a href="{SITE}glossary/">용어 사전</a>'
+           f'<a href="{SITE}trends/">2027 트렌드</a><a href="{SITE}trends-2026/">2026 트렌드</a>'
+           f'<a href="{SITE}glossary/">용어 사전</a>'
            f'<a href="{SITE}updates/">업데이트 기록</a>')
     return ('    <div class="wrap">\n'
             f'      <nav class="footer__nav"><div class="footer__navgroup">{cats}</div>'

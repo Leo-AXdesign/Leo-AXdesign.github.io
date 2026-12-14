@@ -26,6 +26,7 @@ cats = D.cats
 sites = D.sites
 styles = D.styles
 trends = D.trends
+trends_2026 = D.trends_2026
 terms = D.terms
 gloss_groups = D.gloss_groups
 
@@ -37,7 +38,7 @@ today = datetime.date.today().isoformat()
 # 해시(#) 주소는 검색엔진이 별도 페이지로 보지 않으므로, 실제 파일이 있는 주소만 넣습니다.
 PAGE_SLUGS = ["en", "ui-ux", "graphic", "color", "font", "assets", "mockups", "dev", "tools",
               "freelance", "jobs", "ai", "community", "creators",
-              "styles", "trends", "glossary", "lab", "skills", "skills/find-skills", "skills/seo", "skills/hallmark", "about", "updates", "privacy"]
+              "styles", "trends", "trends-2026", "glossary", "lab", "skills", "skills/find-skills", "skills/seo", "skills/hallmark", "about", "updates", "privacy"]
 urls = [(SITE, "1.0", today)] + [(SITE + s + "/", "0.8", today) for s in PAGE_SLUGS]
 urls.append((SITE + "articles/", "0.8", posts[0]["date"] if posts else today))
 # 매주 모으는 채용 공고 페이지 (tools/build-jobs.py 가 만든 뒤에만)
@@ -164,6 +165,8 @@ parts.append(f'      <h3><a href="{SITE}styles/">디자인 스타일 사전</a> 
 parts.append("      <p>" + ", ".join(e(f'{x["name"]}({x.get("en","")})') for x in styles) + ".</p>")
 parts.append(f'      <h3><a href="{SITE}trends/">2027 디자인 트렌드</a> ({len(trends)})</h3>')
 parts.append("      <p>" + ", ".join(e(x["name"]) for x in trends) + ".</p>")
+parts.append(f'      <h3><a href="{SITE}trends-2026/">2026 디자인 트렌드</a> ({len(trends_2026)})</h3>')
+parts.append("      <p>" + ", ".join(e(x["name"]) for x in trends_2026) + ".</p>")
 parts.append(f'      <h3><a href="{SITE}glossary/">디자인 용어 사전</a> ({len(terms)})</h3>')
 parts.append("      <p>" + " · ".join(
     f'{e(g["label"])} {sum(1 for t in terms if t.get("group") == g["id"])}개' for g in gloss_groups) + ".</p>")
@@ -211,9 +214,10 @@ if posts:
     L += [f'- [{x["title"]}]({SITE}articles/{x["slug"]}/): {md(x["desc"])} ({x["date"]}, 약 {x["min"]}분)'
           for x in posts]
 L += ["", "## 자료", "",
-      f"- [디자인 스타일 사전]({SITE}styles/): 아르누보부터 글래스모피즘까지 {len(styles)}가지 그래픽 디자인 양식. 시대, 특징, 대표 인물, AI에게 시킬 때 쓰는 예시 문장",
+      f"- [디자인 스타일 사전]({SITE}styles/): 아르누보부터 글래스모피즘까지 {len(styles)}가지 그래픽 디자인 양식. 시대, 특징, 대표 인물",
       f"- [디자인 용어 사전]({SITE}glossary/): 타이포그래피, 편집·인쇄, 컬러, UI 설계, UX 리서치, 개발 협업 용어 {len(terms)}개",
-      f"- [2027 디자인 트렌드]({SITE}trends/): 2027 리포트와 지속 흐름 {len(trends)}가지. 항목마다 AI에게 시킬 때 쓰는 예시 문장",
+      f"- [2027 디자인 트렌드]({SITE}trends/): 2027 리포트와 지속 흐름 {len(trends)}가지",
+      f"- [2026 디자인 트렌드]({SITE}trends-2026/): 2026년에 실었던 목록 {len(trends_2026)}가지를 그대로 보관. 팬톤 클라우드 댄서, Adobe·Canva·Kittl × Savee·Pinterest의 2026 리포트",
       f"- [읽을거리 목록]({SITE}articles/): 디자인·AI 디자인·커뮤니티에 대해 직접 쓴 글 {len(posts)}편",
       f"- [전체 내용]({SITE}llms-full.txt): 위의 모든 목록과 설명, 글 본문을 마크다운 한 파일로",
       "", "## Optional", "",
@@ -251,6 +255,8 @@ for x in styles:
     F.append(line)
 F += ["", "## 2027 디자인 트렌드", ""]
 F += [f'- **{x["name"]}** ({x.get("area","")}): {md(x.get("desc"))}' for x in trends]
+F += ["", "## 2026 디자인 트렌드 (2026년에 실었던 목록)", ""]
+F += [f'- **{x["name"]}** ({x.get("area","")}): {md(x.get("desc"))}' for x in trends_2026]
 F += ["", "## 디자인 용어 사전", ""]
 for g in gloss_groups:
     part = [t for t in terms if t.get("group") == g["id"]]

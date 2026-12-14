@@ -46,8 +46,10 @@ def ai_subs():
 
 cats = fields(block("CATEGORIES"), ["id", "label", "desc"])
 sites = fields(block("SITES"), ["name", "url", "desc", "cat", "sub"])
-styles = fields(block("STYLES"), ["name", "en", "era", "desc", "traits", "people", "img", "imgTitle", "prompt"])
-trends = fields(block("TRENDS"), ["name", "area", "desc", "img", "imgTitle", "link", "kind", "prompt"])
+styles = fields(block("STYLES"), ["name", "en", "era", "desc", "traits", "people", "img", "imgTitle"])
+trends = fields(block("TRENDS"), ["name", "area", "desc", "img", "imgTitle", "link", "kind"])
+# 2026년에 실었던 목록 (2026 트렌드 화면). 2027 목록과 따로 둡니다
+trends_2026 = fields(block("TRENDS_2026"), ["name", "area", "desc", "img", "imgTitle", "link", "kind"])
 terms = fields(block("GLOSSARY"), ["term", "en", "group", "desc"])
 gloss_groups = fields(block("GLOSSARY_GROUPS"), ["id", "label"])
 

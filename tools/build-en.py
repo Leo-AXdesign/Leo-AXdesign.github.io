@@ -92,7 +92,7 @@ FOOTER_RE = re.compile(r'<footer class="footer">.*?</footer>', re.S)
 footer_links = "".join(f'<a href="#{c["id"]}">{e(cat_en.get(c["id"], c["label"]))}</a>' for c in D.cats)
 FOOTER = f"""<footer class="footer">
     <div class="wrap">
-      <nav class="footer__nav"><div class="footer__navgroup">{footer_links}</div><div class="footer__navgroup"><a href="{SITE}en/articles/">Articles</a><a href="#styles">Style Guide</a><a href="#trends">2027 Trends</a><a href="#glossary">Glossary</a></div></nav>
+      <nav class="footer__nav"><div class="footer__navgroup">{footer_links}</div><div class="footer__navgroup"><a href="{SITE}en/articles/">Articles</a><a href="#styles">Style Guide</a><a href="#trends">2027 Trends</a><a href="#trends-2026">2026 Trends</a><a href="#glossary">Glossary</a></div></nav>
     </div>
     <div class="wrap footer__inner">
       <span>Copyright 2026. Design Hub. all rights reserved.</span>

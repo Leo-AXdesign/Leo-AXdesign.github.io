@@ -141,14 +141,6 @@ LAB_SLUGS = ["risograph", "pop-art", "pixel-art", "punk", "constructivism", "cyb
 def lab_link(item):
     slug = item["img"].rsplit("/", 1)[-1].split(".")[0]
     return f' · <a href="{SITE}lab/#{slug}">내 사진으로 해 보기</a>' if slug in LAB_SLUGS else ""
-# 'AI에게 시킬 때' 한 줄과 복사 버튼. js/app.js 의 promptLine 과 같은 마크업이고, 복사는 js/page.js 가 처리합니다
-PROMPT_NOTE = '<p class="insight-note">‘AI에게 시킬 때’는 양식 이름 대신 재료를 풀어 쓴 예시 문장입니다. 만들려는 주제 뒤에 붙여 쓰고, 도구에 따라 결과가 다르니 색과 재료는 바꿔 가며 써 보세요.</p>'
-def prompt_line(item):
-    if not item.get("prompt"):
-        return ""
-    return ('<p class="aiprompt"><span class="aiprompt__label">AI에게 시킬 때</span>'
-            f'<span class="aiprompt__text">{e(item["prompt"])}</span>'
-            '<button type="button" class="aiprompt__copy" data-done="복사됨">복사</button></p>')
 sb = ['      <ul class="plist">']
 for s in styles:
     sb.append('<li class="plist__item plist__item--illustrated">' + study_image(s) + '<div>'
@@ -156,28 +148,44 @@ for s in styles:
               f'<span class="plist__host">{e(s.get("en",""))} · {e(s.get("era",""))}</span>'
               f'<p class="plist__desc">{e(s.get("desc",""))}</p>'
               f'<p class="plist__meta">{e(s.get("traits",""))}'
-              + (f' · {e(s["people"])}' if s.get("people") else "") + lab_link(s) + "</p>" + prompt_line(s) + "</div></li>")
-sb.extend(["</ul>", ILLUSTRATION_NOTE, PROMPT_NOTE])
+              + (f' · {e(s["people"])}' if s.get("people") else "") + lab_link(s) + "</p></div></li>")
+sb.extend(["</ul>", ILLUSTRATION_NOTE])
 pages.append(("styles", f"디자인 스타일 사전 {len(styles)}가지",
-              "아르누보부터 바우하우스, 스위스 스타일, Y2K, 글래스모피즘까지 유명 그래픽 디자인 양식을 연대순으로 정리했습니다. 양식마다 예시 그림과 AI에게 그대로 시킬 수 있는 문장을 붙였습니다.",
+              "아르누보부터 바우하우스, 스위스 스타일, Y2K, 글래스모피즘까지 유명 그래픽 디자인 양식을 연대순으로 정리했습니다.",
               "\n".join(sb), len(styles), [s["name"] for s in styles], "스타일 사전"))
 
-tb = ['      <ul class="plist">']
-for i, t in enumerate(trends, 1):
-    kind = {"report": "2027 리포트·발표", "prev": "2026 리포트"}.get(t.get("kind"), "지속 흐름")
-    source = (f'<p class="plist__meta"><a href="{e(t["link"])}" target="_blank" rel="noopener noreferrer">공식 출처 ↗</a></p>' if t.get("link") else "")
-    tb.append('<li class="plist__item plist__item--illustrated">' + study_image(t) + '<div>'
-              f'<span class="plist__name">{e(t["name"])}</span>'
-              f'<span class="plist__host">{e(t.get("area",""))} · {kind}</span>'
-              f'<p class="plist__desc">{e(t.get("desc",""))}</p>{prompt_line(t)}{source}</div></li>')
-tb.extend(["</ul>", ILLUSTRATION_NOTE, PROMPT_NOTE,
-           '<p class="insight-note">2026-12-11 확인. 팬톤·WGSN·Canva·Kittl·Envato·Pinterest의 2027 리포트와 계속 쓰이는 표현을 함께 정리했습니다. Adobe의 2027 리포트는 아직 나오지 않아 2026 항목을 따로 표시해 남겨 두었고, Pinterest는 2027에 다시 나오지 않은 2026 항목만 남겼습니다. 인기 순위가 아니며, 적용 조언은 디자인 허브의 편집 의견입니다.</p>'])
-trend_sources = D.fields(D.block("TREND_SOURCES"), ["name", "url"])
-tb.append('<div class="sources"><span class="sources__label">참고 리포트</span>' + ''.join(
-    f'<a class="sources__link" href="{e(t["url"])}" target="_blank" rel="noopener noreferrer">{e(t["name"])} ↗</a>' for t in trend_sources) + '</div>')
+def trend_list(items, year, note, sources_block):
+    """트렌드 목록 한 벌. year 는 '리포트·발표' 앞에 붙는 해, sources_block 은 js/data.js 의 출처 배열 이름."""
+    tb = ['      <ul class="plist">']
+    for t in items:
+        kind = "지속 흐름" if t.get("kind") == "ongoing" else f"{year} 리포트·발표"
+        source = (f'<p class="plist__meta"><a href="{e(t["link"])}" target="_blank" rel="noopener noreferrer">공식 출처 ↗</a></p>' if t.get("link") else "")
+        tb.append('<li class="plist__item plist__item--illustrated">' + study_image(t) + '<div>'
+                  f'<span class="plist__name">{e(t["name"])}</span>'
+                  f'<span class="plist__host">{e(t.get("area",""))} · {kind}</span>'
+                  f'<p class="plist__desc">{e(t.get("desc",""))}</p>{source}</div></li>')
+    tb.extend(["</ul>", ILLUSTRATION_NOTE, f'<p class="insight-note">{note}</p>'])
+    srcs = D.fields(D.block(sources_block), ["name", "url"])
+    tb.append('<div class="sources"><span class="sources__label">참고 리포트</span>' + ''.join(
+        f'<a class="sources__link" href="{e(t["url"])}" target="_blank" rel="noopener noreferrer">{e(t["name"])} ↗</a>' for t in srcs) + '</div>')
+    return "\n".join(tb)
+
 pages.append(("trends", f"2027 디자인 트렌드 {len(trends)}가지",
               "팬톤 아쿠아 스플래시, Canva·Kittl·Envato의 2027 공식 리포트와 지속되는 디자인 흐름. 손맛과 수공예, 콜라주, 에디토리얼 레이아웃부터 UI·타이포·컬러까지 예시 그림과 함께 살펴봅니다.",
-              "\n".join(tb), len(trends), [t["name"] for t in trends], "2027 트렌드"))
+              trend_list(trends, 2027,
+                         '2026-12-11 확인. 팬톤·WGSN·Canva·Kittl·Envato·Pinterest의 2027 리포트와 계속 쓰이는 표현을 함께 정리했습니다. Adobe의 2027 리포트는 아직 나오지 않았습니다. 인기 순위가 아니며, 적용 조언은 디자인 허브의 편집 의견입니다. '
+                         f'지난해 목록은 <a href="{SITE}trends-2026/">2026 트렌드</a>에 따로 남겨 두었습니다.',
+                         "TREND_SOURCES"),
+              len(trends), [t["name"] for t in trends], "2027 트렌드"))
+# 2026년에 실었던 목록. 해가 바뀌어도 지우지 않고 따로 둡니다 (js/data.js 의 TRENDS_2026)
+trends_2026 = D.trends_2026
+pages.append(("trends-2026", f"2026 디자인 트렌드 {len(trends_2026)}가지",
+              "팬톤 클라우드 댄서와 WGSN 트랜스포머티브 틸, Adobe·Canva·Kittl × Savee·Pinterest의 2026 리포트에 나온 디자인 흐름. 2026년 한 해 동안 실었던 목록을 예시 그림과 함께 그대로 남겨 둡니다.",
+              trend_list(trends_2026, 2026,
+                         '2026년 한 해 동안 실었던 목록을 그대로 남겨 둔 것입니다. Adobe·Canva·Kittl × Savee·Pinterest의 2026 리포트와 팬톤·WGSN의 2026 색을 담았고, 설명은 당시 기준입니다. 인기 순위가 아니며, 적용 조언은 디자인 허브의 편집 의견입니다. '
+                         f'올해 목록은 <a href="{SITE}trends/">2027 트렌드</a>에 있습니다.',
+                         "TREND_SOURCES_2026"),
+              len(trends_2026), [t["name"] for t in trends_2026], "2026 트렌드"))
 
 # 용어 사전
 gb = []
@@ -219,10 +227,10 @@ ABOUT = f"""
     <p class="ptext">쓰다 보니 아쉬운 게 생겨서 몇 가지를 더 붙였습니다.</p>
     <ul class="ptext-list">
       <li><a href="{SITE}styles/">스타일 사전</a>은 클라이언트가 "바우하우스 느낌으로 가죠" 할 때 바로 열어볼 용도입니다.
-      {n_style}가지 양식을 연대순으로 놓고, 시대와 특징, 대표 인물, 대표 이미지를 같이 넣었습니다. AI에게 그 느낌을 시킬 때 붙여 넣을 문장도 양식마다 한 줄씩 달았습니다.</li>
+      {n_style}가지 양식을 연대순으로 놓고, 시대와 특징, 대표 인물, 대표 이미지를 같이 넣었습니다.</li>
       <li><a href="{SITE}glossary/">용어 사전</a>은 인쇄소에서 도련이 어떻고 오시가 어떻고 하는 말을 들었을 때를 위한 것입니다.
       타이포그래피부터 UI 설계, 개발 협업 용어까지 {n_term}개.</li>
-      <li><a href="{SITE}trends/">2027 트렌드</a>는 매년 리포트 찾아 헤매기가 번거로워서 정리해 둡니다. {n_trend}가지.</li>
+      <li><a href="{SITE}trends/">2027 트렌드</a>는 매년 리포트 찾아 헤매기가 번거로워서 정리해 둡니다. {n_trend}가지. 지난 <a href="{SITE}trends-2026/">2026 트렌드</a> {len(D.trends_2026)}가지도 지우지 않고 따로 둡니다.</li>
     </ul>
 
     <h2 class="psub">고르는 기준</h2>
@@ -790,6 +798,7 @@ SHORT_DESC = {PAGE_META[c["id"]][0]: c.get("desc", "") for c in cats if c["id"] 
 SHORT_DESC.update({
     "styles": "유명 그래픽 디자인 양식과 흐름",
     "trends": "2027 공식 리포트와 지속 흐름 · 12월 11일 확인",
+    "trends-2026": "2026 공식 리포트와 그해의 지속 흐름 · 2026년 목록 그대로",
     "glossary": "디자인 · 편집/인쇄 · UI/UX 구축 시 자주 쓰는 용어",
     "talk": "디자인 이야기를 편하게 나누는 공간",
     "updates": "사이트를 넣고 옮기고 고친 날짜별 기록",
@@ -960,7 +969,7 @@ doc = document(title="Design Talk", desc=TALK_EN_DESC, url=TALK_EN_URL, body=tal
 p = ROOT / "index.html"
 doc = p.read_text(encoding="utf-8")
 _prose = {sl for sl, *_ in PROSE_PAGES}
-INSIGHT = {"styles", "trends", "glossary"}
+INSIGHT = {"styles", "trends", "trends-2026", "glossary"}
 
 def _group(slugs):
     return "".join(f'<a href="{SITE}{pg[0]}/">{e(pg[6])}</a>'
