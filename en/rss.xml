@@ -89,6 +89,93 @@
     </ul>]]></content:encoded>
     </item>
     <item>
+      <title>For anyone who retypes the modal rule in every new chat: Figma&#x27;s agent gets file memory and an effort dial</title>
+      <link>https://designrefs.com/en/articles/figma-agent-december-memory-model-effort-queue/</link>
+      <guid isPermaLink="true">https://designrefs.com/en/articles/figma-agent-december-memory-model-effort-queue/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>AI Design</category>
+      <description>On December 15 Figma shipped eight agent updates at once. We cover four that change daily use (file memory, model and effort selection, prompt queue, @Figma in comments) as far as the release note, blog and help pages go.</description>
+      <content:encoded><![CDATA[    <p class="ptext">One release-note entry holds eight features. Figma posted &quot;December updates to the Figma agent&quot; on December 15. Glass effects, video attachments and skill import get most of the attention, but this piece picks the four that change how you work every day: file memory, model and effort selection, the prompt queue, and tagging @Figma in comments.</p>
+    <p class="ptext">They share one theme. They are less about what to ask the agent and more about how much context and how many credits each request carries. If you have ever opened a new chat and retyped &quot;modals in this file use this component,&quot; the first one is for you.</p>
+    <p class="art__note">We read the release note, the linked Figma blog post, two help articles (working with the agent, optimizing AI credits) and the featured-connectors article. These features had not reached our account, so we did not try them. Everything below is what the pages say.</p>
+    <figure class="art__fig">
+      <img src="https://designrefs.com/articles/img/figma-agent-december-memory-model-effort-queue-shot1.webp" alt="Figma release notes (source: https://www.figma.com/release-notes/, captured 2026-12-16)" loading="lazy" decoding="async" />
+      <figcaption>Figma release notes (source: https://www.figma.com/release-notes/, captured 2026-12-16)</figcaption>
+    </figure>
+    <h2 class="psub" id="s1">Eight features, sorted by timing</h2>
+    <p class="ptext">They do not all open at once. Going by the timing in the blog post:</p>
+    <div class="art__tablewrap"><table class="art__table">
+      <thead><tr><th>Feature</th><th>Timing</th><th>Note</th></tr></thead>
+      <tbody>
+        <tr><td>Glass effects</td><td>Today</td><td>Applies to interface elements and shapes</td></tr>
+        <tr><td>Prompt queue</td><td>Today</td><td>Line up follow-up prompts while the agent works</td></tr>
+        <tr><td>Skill import</td><td>Today</td><td>Users with agent access</td></tr>
+        <tr><td>File memory</td><td>Rolling out</td><td>Single file only</td></tr>
+        <tr><td>Model and effort selection</td><td>Rolling out</td><td>Gives control over credit use</td></tr>
+        <tr><td>@Figma in comments</td><td>Rolling out</td><td>Professional, Organization, Enterprise</td></tr>
+        <tr><td>Video attachments</td><td>Rolling out</td><td>MP4</td></tr>
+        <tr><td>Connectors and Community search</td><td>Rolling out</td><td>Pulls in context from outside tools</td></tr>
+      </tbody>
+    </table></div>
+    <p class="art__note">Source: <a href="https://www.figma.com/release-notes/" target="_blank" rel="noopener">Figma Release Notes, 2026-12-15</a>, <a href="https://www.figma.com/blog/9-figma-agent-updates/" target="_blank" rel="noopener">Figma Blog: 9 Figma agent updates</a> (checked 2026-12-16)</p>
+    <p class="ptext">The help article is looser. It says file memory, model and effort selection and tagging in comments are rolling out gradually in Figma Design through January 2027. It also says some features need a paid plan and are not available on the free Starter plan. If you do not see the controls yet, that is expected.</p>
+    <h2 class="psub" id="s2">New chats start from a blank page</h2>
+    <p class="ptext">Agent conversations are split by chat. The credits help article says a chat&#x27;s full history is carried forward as context, so long chats make even simple prompts more expensive, and it suggests starting a new chat for unrelated work. The catch is that a new chat is blank. You have to restate earlier decisions.</p>
+    <p class="ptext">File memory fills that gap. The help page says the agent can use context from earlier chats in the same design file. Its example is a preference for the modal component, which carries into later chats.</p>
+    <p class="ptext">The blog names three kinds of things worth sharing:</p>
+    <ul class="ptext-list">
+      <li>Design system patterns to follow or avoid</li>
+      <li>Learnings from research</li>
+      <li>Creative directions you have chosen</li>
+    </ul>
+    <p class="ptext">Memory is limited to one file. Another help line hints at a split: custom skills, once created, are available in every file. Decisions tied to one file could go in memory, and rules that hold everywhere in a skill. That split is our reading of the two pages, not something Figma recommends.</p>
+    <h2 class="psub" id="s3">One dial changes the credit bill</h2>
+    <p class="ptext">New chats start on Auto. If the picker is available, you can choose a model and an effort level in the sidebar chat or the on-canvas prompt box. The help page&#x27;s rule is simple: smaller models and lower effort for simple work such as renaming layers or frames, larger models and higher effort for complex work such as multi-screen flows.</p>
+    <p class="ptext">The blog&#x27;s examples are more concrete:</p>
+    <div class="art__tablewrap"><table class="art__table">
+      <thead><tr><th>Task</th><th>Suggested setting</th></tr></thead>
+      <tbody>
+        <tr><td>Bulk layer renames, changing a typeface across screens</td><td>Faster model, lower effort</td></tr>
+        <tr><td>Exploring several directions, checking a multi-screen flow against the design system</td><td>More capable model, higher effort</td></tr>
+      </tbody>
+    </table></div>
+    <p class="art__note">Source: <a href="https://www.figma.com/blog/9-figma-agent-updates/" target="_blank" rel="noopener">Figma Blog: 9 Figma agent updates</a> (checked 2026-12-16)</p>
+    <p class="ptext">The help page says the picker gives you &quot;more control over your AI credit consumption&quot; and adds that usage also depends on task complexity and the context you provide. The dial alone does not set the bill. The blog says OpenAI and Anthropic models are available now, with more planned.</p>
+    <p class="ptext">The credits article also has advice you can use without the picker. Scope your canvas selection to the relevant frame or layer instead of the whole page, and put scope, requirements and the desired end state in the first prompt to cut follow-ups. Check the balance under AI balance in the file&#x27;s main menu. It connects to our earlier piece on <a href="https://designrefs.com/articles/figma-agent-ai-credits-ga/">spreading a month of Figma agent credits</a>.</p>
+    <h2 class="psub" id="s4">Line up the next prompt while it works</h2>
+    <p class="ptext">The prompt queue is already live. While the agent works, you can add follow-up prompts, and it runs them in order. You can drag them to reorder. The help page says they run within the same chat.</p>
+    <p class="ptext">The blog&#x27;s example: replace components, then audit button sizes and spacing, then ask for a summary of the migration. It is a way to split work that gets muddled in one long sentence.</p>
+    <p class="ptext">There is a difference in grain from the credits article, which says to start a new chat for unrelated work. The queue keeps you in the same chat. A reasonable split is the queue when each step depends on the last, and a new chat when the direction changes entirely. Keep in mind that a longer chat raises context cost, per the credits article.</p>
+    <h2 class="psub" id="s5">A comment thread becomes the instruction</h2>
+    <p class="ptext">Type @Figma in a comment and the agent reads the discussion and acts. The blog&#x27;s example is &quot;@Figma try both,&quot; which lays out several directions on the canvas when a thread is split between two options. If the requested change is clear, it can make the edit. Reply to one of the agent&#x27;s review comments with @Figma to apply that suggestion. You can also annotate your own work and tag @Figma to start parallel agent threads.</p>
+    <p class="ptext">This is the only item with plans named: Professional, Organization and Enterprise, rolling out over the coming weeks. In teams that review by comment, it shrinks the step where a person reads the thread and then makes the change. If the thread is vague, the agent reads that vagueness too, which is probably why the blog says to tag when the request is clear.</p>
+    <h2 class="psub" id="s6">The other four, and what connectors need</h2>
+    <p class="ptext">One line each:</p>
+    <ul class="ptext-list">
+      <li>Glass effects: add a glass look to an existing design and adjust frosting and how much the image beneath distorts. A Community playground has examples.</li>
+      <li>Video attachments: attach an MP4 so the agent can use the frames and audio as reference. It also had its own entry on December 4.</li>
+      <li>Skill import: move skills made in Codex into Figma. The limit is 65K per skill, and a connected agent can compress one that is too big. The blog also suggests a scheduled prompt in Claude Code or Codex to keep them current.</li>
+      <li>Connectors and Community search: bring in outside context such as a Notion brief or Google Drive research notes.</li>
+    </ul>
+    <p class="ptext">Connectors got their own Community browsing entry on December 14. The help article lists 22 featured connectors that Figma vetted for security and privacy, including Notion, Slack, Google Drive, GitHub, Linear, Mobbin, Atlassian, Dovetail and zeroheight. In agent chat, open the menu, choose Connectors, then Manage. You need edit access to the file and an account with the outside service, and write tools are off by default. Each tool can be set to ask before running, always run, or never run. The article warns that outside content can carry prompt injection. The credits article adds a tip: point to the specific file or ticket when you use a connector.</p>
+    <h2 class="psub" id="s7">What to try with what is open today</h2>
+    <p class="ptext">Memory and the model picker may not be in your account yet. With what is live, a workable order:</p>
+    <ol class="ptext-list">
+      <li>Split today&#x27;s tasks into simple and complex. Group the layer-renaming kind of work. When the picker opens, that is the batch to run at low effort.</li>
+      <li>Line up checks that depend on the previous result in the queue. Start a new chat when the direction is different.</li>
+      <li>Count the sentences you retype in every new chat. Ones that apply to one file are memory candidates, and ones that apply to every file are skill candidates.</li>
+      <li>Pick one review-thread comment with a clear change request, and try it first when @Figma in comments opens.</li>
+    </ol>
+    <p class="art__note">Sources</p>
+    <ul class="ptext-list">
+      <li><a href="https://www.figma.com/release-notes/" target="_blank" rel="noopener">Figma Release Notes: December updates to the Figma agent (2026-12-15)</a></li>
+      <li><a href="https://www.figma.com/blog/9-figma-agent-updates/" target="_blank" rel="noopener">Figma Blog: 9 Figma agent updates</a></li>
+      <li><a href="https://help.figma.com/hc/en-us/articles/37998629035799-Work-with-the-Figma-agent-in-design-files" target="_blank" rel="noopener">Figma Help Center: Work with the Figma agent in design files</a></li>
+      <li><a href="https://help.figma.com/hc/en-us/articles/43707097479575-Best-practices-for-optimizing-AI-credits-with-the-Figma-agent" target="_blank" rel="noopener">Figma Help Center: Best practices for optimizing AI credits with the Figma agent</a></li>
+      <li><a href="https://help.figma.com/hc/en-us/articles/35440096186007" target="_blank" rel="noopener">Figma Help Center: Featured connectors</a></li>
+    </ul>]]></content:encoded>
+    </item>
+    <item>
       <title>For teams that copy crit prompts out of Slack: Figma adds workspace scope for publishing templates and skills</title>
       <link>https://designrefs.com/en/articles/figma-workspace-publish-templates-skills/</link>
       <guid isPermaLink="true">https://designrefs.com/en/articles/figma-workspace-publish-templates-skills/</guid>

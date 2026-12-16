@@ -175,6 +175,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://designrefs.com/articles/figma-agent-december-memory-model-effort-queue/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://designrefs.com/articles/figma-workspace-publish-templates-skills/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -404,6 +410,12 @@
   </url>
   <url>
     <loc>https://designrefs.com/en/articles/nano-banana-3-layers-transparent-svg/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://designrefs.com/en/articles/figma-agent-december-memory-model-effort-queue/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
