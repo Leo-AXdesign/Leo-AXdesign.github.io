@@ -6,7 +6,88 @@
     <atom:link href="https://designrefs.com/en/rss.xml" rel="self" type="application/rss+xml" />
     <description>Notes from a designer in Korea: working with AI, putting style into words, collecting references and design communities. Translated from Korean.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 03 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>One image, three layers: Nano Banana 3 splits background, objects and text</title>
+      <link>https://designrefs.com/en/articles/nano-banana-3-layers-transparent-svg/</link>
+      <guid isPermaLink="true">https://designrefs.com/en/articles/nano-banana-3-layers-transparent-svg/</guid>
+      <pubDate>Wed, 16 Dec 2026 09:00:00 +0900</pubDate>
+      <category>AI Design</category>
+      <description>Google released Nano Banana 3 on December 8. We checked what Google&#x27;s posts and press coverage say about layers, object edits, transparent backgrounds and SVG output, and why we could not list a price.</description>
+      <content:encoded><![CDATA[    <p class="ptext">One flat image becomes three layers: background, objects and text. That is the line in Google&#x27;s Nano Banana 3 announcement of December 8 that matters most to designers. Until now an image model returned a single flat picture, and if one word was wrong you re-rolled the whole thing or redid the text in Photoshop. This model aims at that gap.</p>
+    <p class="ptext">Google also opened a redesigned image screen in the Gemini app the same day, at gemini.google.com/images. What follows comes from two Google blog posts plus TechCrunch and 9to5Google.</p>
+    <p class="art__note">We read two Google posts and two news reports. We did not find an API doc or pricing page and did not test the model ourselves, so we make no claim about how cleanly layers separate.</p>
+    <figure class="art__fig">
+      <img src="https://designrefs.com/articles/img/nano-banana-3-layers-transparent-svg-shot1.webp" alt="Nano Banana 3 model page (source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/, captured 2026-12-09)" loading="lazy" decoding="async" />
+      <figcaption>Nano Banana 3 model page (source: https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/, captured 2026-12-09)</figcaption>
+    </figure>
+    <h2 class="psub" id="s1">Four editing features Google lists</h2>
+    <div class="art__tablewrap"><table class="art__table">
+      <thead><tr><th>Feature</th><th>What Google says</th></tr></thead>
+      <tbody>
+        <tr><td>Layers</td><td>Splits a flat image into background, object and text layers and fills in hidden areas so each can be edited</td></tr>
+        <tr><td>Object selection</td><td>Pick one object with a tap, doodle or prompt; the rest of the scene stays unchanged</td></tr>
+        <tr><td>Color and type</td><td>Recolor objects with a hex code and restyle text by naming a font</td></tr>
+        <tr><td>Transparent background</td><td>Make stickers, icons and assets with transparent backgrounds, or extract a subject from an existing image</td></tr>
+      </tbody>
+    </table></div>
+    <p class="art__note">Source: <a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">Google, Nano Banana 3 model page</a> (checked 2026-12-09)</p>
+    <p class="ptext">Hex codes and font names echo how design systems already talk. Google does not name PNG as the transparent format. TechCrunch adds that the model can separate a subject into icons and stickers.</p>
+    <h2 class="psub" id="s2">Where SVG comes from</h2>
+    <p class="ptext">Google&#x27;s page says to request SVG output in the API or Google Flow, giving a layered vector file with live editable text and scene-aware effects. 9to5Google says the same. TechCrunch describes SVG export more broadly, and we could not confirm from Google whether the Gemini app offers it.</p>
+    <p class="ptext">In October we opened the <a href="https://designrefs.com/articles/nano-banana-2-1-designers/">Nano Banana 2.1 price list</a> and found 4K was not half price. We cannot repeat that exercise here: Google&#x27;s page gives no figures and only mentions paid API tiers and subscriptions. Prices that turned up in search could not be checked against an official page, so we left them out.</p>
+    <h2 class="psub" id="s3">Where you can use it</h2>
+    <div class="art__tablewrap"><table class="art__table">
+      <thead><tr><th>Route</th><th>Condition</th></tr></thead>
+      <tbody>
+        <tr><td>Gemini app, Google Search, Gemini Notebook</td><td>Users 18 and older</td></tr>
+        <tr><td>Google Pics, Docs, Slides, Drive</td><td>AI Pro, Ultra, AI Pro for Education, select Workspace Business and Enterprise</td></tr>
+        <tr><td>Google Flow</td><td>Extra tools for AI Pro and Ultra</td></tr>
+        <tr><td>Gemini API, AI Studio</td><td>Paid API tier</td></tr>
+        <tr><td>Third parties</td><td>Adobe, Figma (Weave), Comfy and Unreal Engine are named by Google</td></tr>
+      </tbody>
+    </table></div>
+    <p class="art__note">Source: Google model page, <a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" target="_blank" rel="noopener">Google, Gemini app image experience</a>, <a href="https://9to5google.com/2026/12/08/nano-banana-3-launch/" target="_blank" rel="noopener">9to5Google</a> (checked 2026-12-09)</p>
+    <p class="ptext">Figma&#x27;s presence is worth a note. How credits are charged when you call a model inside Figma is covered in our <a href="https://designrefs.com/articles/figma-mcp-weave-models-credits/">Weave models piece</a>. We could not confirm under what terms Nano Banana 3 joins that list.</p>
+    <h2 class="psub" id="s4">What changes in the app</h2>
+    <p class="ptext">The Gemini app post focuses on the image screen more than layers.</p>
+    <ul class="ptext-list">
+      <li>A gallery of templates and styles you can apply</li>
+      <li>Up to four images at once, ten for AI Pro and Ultra</li>
+      <li>Custom styles from reference images or saved colors and fonts, called with @name and shareable</li>
+      <li>Every output carries an invisible SynthID watermark and C2PA Content Credentials</li>
+    </ul>
+    <p class="ptext">Calling a style with @name could spare you from retyping brand colors and fonts. The C2PA data also matters if you hand AI output to clients. Whether it survives export or transfer to other tools is not stated.</p>
+    <h2 class="psub" id="s5">Two accounts that disagree</h2>
+    <ul class="ptext-list">
+      <li>Upscaling: Google&#x27;s page says native 1K and 2K with upscaling to 4K and 8K; 9to5Google says up to 8K</li>
+      <li>Layers: the model page and reports mention them, but the Gemini app post does not use the word, so we cannot say the app screen can split layers</li>
+      <li>Status: one outlet describes a staged rollout, while Google and others treat it as a full launch</li>
+    </ul>
+    <p class="ptext">We followed Google&#x27;s wording. Whether layer splitting works in the app is something you have to open and check.</p>
+    <h2 class="psub" id="s6">Three tests worth running</h2>
+    <p class="ptext">Google gives no sample prompts. These are our own tests built from the feature list.</p>
+    <ol class="ptext-list">
+      <li>Split a banner with text into layers and check whether the text layer arrives as live text</li>
+      <li>Recolor one object with a hex code and see whether shadows and the rest of the scene hold</li>
+      <li>Export an icon set on a transparent background and place it on white and dark backgrounds to inspect the edges</li>
+    </ol>
+    <p class="ptext">The third matters most, because rough edges on a transparent cutout show immediately. Google gives no quality numbers for it.</p>
+    <h2 class="psub" id="s7">Still blank</h2>
+    <ul class="ptext-list">
+      <li>Price: we found no official figure</li>
+      <li>Daily limits: not stated by Google or the reports</li>
+      <li>Layer count and file format: how layers are downloaded is not described</li>
+      <li>Availability in Korea: regions are not mentioned</li>
+    </ul>
+    <p class="art__note">Sources</p>
+    <ul class="ptext-list">
+      <li><a href="https://blog.google/innovation-and-ai/products/gemini-app/nano-banana-3-gemini-app/" target="_blank" rel="noopener">Google: Introducing Nano Banana 3 and a fresh new image experience in Gemini (2026-12-08)</a></li>
+      <li><a href="https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/" target="_blank" rel="noopener">Google: Nano Banana 3 model page</a></li>
+      <li><a href="https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/" target="_blank" rel="noopener">TechCrunch (2026-12-08)</a></li>
+      <li><a href="https://9to5google.com/2026/12/08/nano-banana-3-launch/" target="_blank" rel="noopener">9to5Google (2026-12-08)</a></li>
+    </ul>]]></content:encoded>
+    </item>
     <item>
       <title>For teams that copy crit prompts out of Slack: Figma adds workspace scope for publishing templates and skills</title>
       <link>https://designrefs.com/en/articles/figma-workspace-publish-templates-skills/</link>
