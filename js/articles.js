@@ -1,6 +1,7 @@
 // 이 파일은 tools/build-articles.py 가 만듭니다. 직접 고치지 마세요.
 // 글은 content/articles/*.md 에서 고칩니다.
 const ARTICLES = [
+  { slug: "canva-cora-templates-beside-ai", title: "캔바 Cora는 AI 시안이 서로 닮는 문제를 템플릿 진열대로 푼다", desc: "12월 초 캔바가 열두 개 가까운 AI 에이전트를 Cora 하나로 합쳤다. 사람이 만든 템플릿을 AI 옆에 펼쳐 보여 주고, 결과를 개별 요소 단위로 고치게 한다는 보도 내용을 따라가 본다.", date: "2026-12-22", tag: "AI 디자인", min: 5, views: ["ai", "tool", "graphic"] },
   { slug: "nano-banana-3-layers-transparent-svg", title: "이미지 한 장이 배경·사물·글자 세 층으로 나뉜다, 나노 바나나 3", desc: "12월 8일 구글이 나노 바나나 3을 내놓았다. 평평한 이미지를 층으로 나누고, 사물 하나만 고치고, 투명 배경과 SVG를 받는다는 기능을 구글 글과 보도에서 어디까지 확인할 수 있는지, 가격은 왜 못 적었는지 정리했다.", date: "2026-12-16", tag: "AI 디자인", min: 4, views: ["ai", "tool", "graphic"] },
   { slug: "figma-agent-december-memory-model-effort-queue", title: "새 채팅마다 모달 규칙을 다시 적던 사람에게: 피그마 에이전트의 파일 메모리와 노력 수준 칸", desc: "12월 15일 피그마가 에이전트 업데이트 여덟 가지를 한 번에 올렸다. 그중 파일 메모리, 모델·노력 수준 선택, 프롬프트 대기열, 댓글에서 @Figma 호출을 도움말과 블로그에 적힌 범위까지 옮겼다.", date: "2026-12-16", tag: "AI 디자인", min: 6, views: ["ai", "tool", "uiux"] },
   { slug: "figma-workspace-publish-templates-skills", title: "디자인 크릿 프롬프트를 슬랙에서 복사해 쓰던 팀에게, 피그마가 템플릿과 스킬의 게시 범위에 워크스페이스를 더했다", desc: "11월 30일 피그마가 FigJam·슬라이드·메이크 템플릿과 에이전트 스킬을 워크스페이스에 게시할 수 있게 했다. 엔터프라이즈 플랜에 먼저 나가는 이 기능이 팀·조직 게시와 어떻게 다른지, 도움말에 적힌 스킬 만드는 법과 제한을 함께 옮겼다.", date: "2026-12-03", tag: "AI 디자인", min: 6, views: ["ai", "tool", "uiux"] },

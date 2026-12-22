@@ -22,6 +22,7 @@
 
 ## 읽을거리 (직접 쓴 글)
 
+- [캔바 Cora는 AI 시안이 서로 닮는 문제를 템플릿 진열대로 푼다](https://designrefs.com/articles/canva-cora-templates-beside-ai/): 12월 초 캔바가 열두 개 가까운 AI 에이전트를 Cora 하나로 합쳤다. 사람이 만든 템플릿을 AI 옆에 펼쳐 보여 주고, 결과를 개별 요소 단위로 고치게 한다는 보도 내용을 따라가 본다. (2026-12-22, 약 5분)
 - [이미지 한 장이 배경·사물·글자 세 층으로 나뉜다, 나노 바나나 3](https://designrefs.com/articles/nano-banana-3-layers-transparent-svg/): 12월 8일 구글이 나노 바나나 3을 내놓았다. 평평한 이미지를 층으로 나누고, 사물 하나만 고치고, 투명 배경과 SVG를 받는다는 기능을 구글 글과 보도에서 어디까지 확인할 수 있는지, 가격은 왜 못 적었는지 정리했다. (2026-12-16, 약 4분)
 - [새 채팅마다 모달 규칙을 다시 적던 사람에게: 피그마 에이전트의 파일 메모리와 노력 수준 칸](https://designrefs.com/articles/figma-agent-december-memory-model-effort-queue/): 12월 15일 피그마가 에이전트 업데이트 여덟 가지를 한 번에 올렸다. 그중 파일 메모리, 모델·노력 수준 선택, 프롬프트 대기열, 댓글에서 @Figma 호출을 도움말과 블로그에 적힌 범위까지 옮겼다. (2026-12-16, 약 6분)
 - [디자인 크릿 프롬프트를 슬랙에서 복사해 쓰던 팀에게, 피그마가 템플릿과 스킬의 게시 범위에 워크스페이스를 더했다](https://designrefs.com/articles/figma-workspace-publish-templates-skills/): 11월 30일 피그마가 FigJam·슬라이드·메이크 템플릿과 에이전트 스킬을 워크스페이스에 게시할 수 있게 했다. 엔터프라이즈 플랜에 먼저 나가는 이 기능이 팀·조직 게시와 어떻게 다른지, 도움말에 적힌 스킬 만드는 법과 제한을 함께 옮겼다. (2026-12-03, 약 6분)
@@ -82,7 +83,7 @@
 - [디자인 용어 사전](https://designrefs.com/glossary/): 타이포그래피, 편집·인쇄, 컬러, UI 설계, UX 리서치, 개발 협업 용어 155개
 - [2027 디자인 트렌드](https://designrefs.com/trends/): 2027 리포트와 지속 흐름 33가지
 - [2026 디자인 트렌드](https://designrefs.com/trends-2026/): 2026년에 실었던 목록 31가지를 그대로 보관. 팬톤 클라우드 댄서, Adobe·Canva·Kittl × Savee·Pinterest의 2026 리포트
-- [읽을거리 목록](https://designrefs.com/articles/): 디자인·AI 디자인·커뮤니티에 대해 직접 쓴 글 53편
+- [읽을거리 목록](https://designrefs.com/articles/): 디자인·AI 디자인·커뮤니티에 대해 직접 쓴 글 54편
 - [전체 내용](https://designrefs.com/llms-full.txt): 위의 모든 목록과 설명, 글 본문을 마크다운 한 파일로
 
 ## Optional
