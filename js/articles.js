@@ -1,6 +1,7 @@
 // 이 파일은 tools/build-articles.py 가 만듭니다. 직접 고치지 마세요.
 // 글은 content/articles/*.md 에서 고칩니다.
 const ARTICLES = [
+  { slug: "figma-library-guidelines-edit-three-ways", title: "버튼 규칙 한 줄을 바꿔야 할 때, 피그마 라이브러리 가이드라인은 이제 세 군데서 고친다", desc: "12월 16일 피그마가 라이브러리에 붙인 가이드라인 파일을 편집기, 에이전트, MCP로 고치게 했다. 파일 형식과 용량 한도, 게시해야 반영되는 점, 아직 안 되는 것을 공식 문서로 따라가 본다.", date: "2026-12-24", tag: "AI 디자인", min: 4, views: ["ai", "tool", "uiux"] },
   { slug: "canva-cora-templates-beside-ai", title: "캔바 Cora는 AI 시안이 서로 닮는 문제를 템플릿 진열대로 푼다", desc: "12월 초 캔바가 열두 개 가까운 AI 에이전트를 Cora 하나로 합쳤다. 사람이 만든 템플릿을 AI 옆에 펼쳐 보여 주고, 결과를 개별 요소 단위로 고치게 한다는 보도 내용을 따라가 본다.", date: "2026-12-22", tag: "AI 디자인", min: 5, views: ["ai", "tool", "graphic"] },
   { slug: "nano-banana-3-layers-transparent-svg", title: "이미지 한 장이 배경·사물·글자 세 층으로 나뉜다, 나노 바나나 3", desc: "12월 8일 구글이 나노 바나나 3을 내놓았다. 평평한 이미지를 층으로 나누고, 사물 하나만 고치고, 투명 배경과 SVG를 받는다는 기능을 구글 글과 보도에서 어디까지 확인할 수 있는지, 가격은 왜 못 적었는지 정리했다.", date: "2026-12-16", tag: "AI 디자인", min: 4, views: ["ai", "tool", "graphic"] },
   { slug: "figma-agent-december-memory-model-effort-queue", title: "새 채팅마다 모달 규칙을 다시 적던 사람에게: 피그마 에이전트의 파일 메모리와 노력 수준 칸", desc: "12월 15일 피그마가 에이전트 업데이트 여덟 가지를 한 번에 올렸다. 그중 파일 메모리, 모델·노력 수준 선택, 프롬프트 대기열, 댓글에서 @Figma 호출을 도움말과 블로그에 적힌 범위까지 옮겼다.", date: "2026-12-16", tag: "AI 디자인", min: 6, views: ["ai", "tool", "uiux"] },
