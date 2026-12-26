@@ -6,7 +6,67 @@
     <atom:link href="https://designrefs.com/en/rss.xml" rel="self" type="application/rss+xml" />
     <description>Notes from a designer in Korea: working with AI, putting style into words, collecting references and design communities. Translated from Korean.</description>
     <language>en</language>
-    <lastBuildDate>Thu, 24 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 09:00:00 +0900</lastBuildDate>
+    <item>
+      <title>Three login screen options, right inside the ChatGPT chat: Figma&#x27;s live canvas now opens there</title>
+      <link>https://designrefs.com/en/articles/figma-plugin-chatgpt-live-canvas-spec-slides/</link>
+      <guid isPermaLink="true">https://designrefs.com/en/articles/figma-plugin-chatgpt-live-canvas-spec-slides/</guid>
+      <pubDate>Sat, 26 Dec 2026 09:00:00 +0900</pubDate>
+      <category>AI Design</category>
+      <description>On December 15 the Figma plugin brought the live canvas into ChatGPT, covering design exploration, Specs and FigJam-to-Slides. We follow Figma&#x27;s blog and OpenAI&#x27;s plugin page for what works, example prompts and admin setup.</description>
+      <content:encoded><![CDATA[    <p class="ptext">&quot;Give me three login screen options.&quot; You type that into ChatGPT, then open Figma in another window to look at the one you like. Since December 15 that round trip gets shorter, because the Figma plugin opens a live canvas inside the ChatGPT conversation.</p>
+    <p class="ptext">This is based on Figma&#x27;s blog post (December 15), OpenAI&#x27;s Figma plugin page and Figma&#x27;s release notes. We haven&#x27;t connected it ourselves, so we don&#x27;t judge output quality. We only pass on what the official pages say.</p>
+    <figure class="art__fig">
+      <img src="https://designrefs.com/articles/img/figma-plugin-chatgpt-live-canvas-spec-slides-shot1.webp" alt="Figma blog: Explore, design, and build with the Figma plugin in ChatGPT (Source: https://www.figma.com/blog/figma-plugin-in-chatgpt/, captured 2026-12-25)" loading="lazy" decoding="async" />
+      <figcaption>Figma blog: Explore, design, and build with the Figma plugin in ChatGPT (Source: https://www.figma.com/blog/figma-plugin-in-chatgpt/, captured 2026-12-25)</figcaption>
+    </figure>
+    <h2 class="psub" id="s1">Talk in the chat, edit on the canvas</h2>
+    <p class="ptext">The post (by Oscar Watson-Smith and Nile Phillips) opens with &quot;the Figma plugin brings the live canvas into ChatGPT.&quot; With a Figma file open you can ask ChatGPT to explore an idea or update a design, select one element so it knows what you mean, or edit directly in Figma.</p>
+    <p class="ptext">Teammates can join the same canvas inside ChatGPT to edit, comment and review. The Figma agent organizes comments, summarizes feedback and captures decisions.</p>
+    <p class="ptext">The December 15 release note is titled &quot;FigJam, Specs, and Slides, now in ChatGPT&quot;: brainstorm in FigJam, align on requirements in Specs, share plans in Slides, all from the chat.</p>
+    <h2 class="psub" id="s2">Four requests from the official page</h2>
+    <p class="ptext">OpenAI&#x27;s plugin page lists example prompts.</p>
+    <div class="art__tablewrap"><table class="art__table">
+      <thead><tr><th>Goal</th><th>Prompt on the page</th></tr></thead>
+      <tbody>
+        <tr><td>Brief to screens</td><td>Turn our latest product brief in Google Drive into a landing page design with desktop and mobile layouts.</td></tr>
+        <tr><td>Several options</td><td>Create 3 options for a login page.</td></tr>
+        <tr><td>Text to storyboard</td><td>Convert this user journey text into a storyboard layout with frames for key moments and annotations.</td></tr>
+        <tr><td>Process diagram</td><td>Create a FigJam flow diagram for our procurement process from request to approval to payment including decision points.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="art__note">Source: <a href="https://openai.com/business/plugins/figma/" target="_blank" rel="noopener">OpenAI: Figma plugin</a> (checked 2026-12-25)</p>
+    <p class="ptext">The Google Drive brief in the first row echoes the <a href="https://designrefs.com/articles/figma-agent-google-drive-connector/">Figma agent&#x27;s Drive connector</a> we covered on November 9.</p>
+    <p class="ptext">The page also lists 19 skills, among them figma-design-to-code, figma-generate-design, figma-generate-diagram, figma-code-connect and figma-add-prototyping.</p>
+    <h2 class="psub" id="s3">From three options to one Spec</h2>
+    <p class="ptext">The blog&#x27;s first scene is exploration. A designer sets a few directions, makes variations on the canvas and gathers team feedback. The Figma agent organizes the feedback, and ChatGPT writes an implementation Spec from the chosen design and comments.</p>
+    <p class="ptext">The Spec covers requirements, design decisions and open questions. The sample prompt asks for the goal, interface details, implementation considerations and open questions, with confirmed decisions kept apart from ideas still under review. That separation matters: when a developer reads a Spec where &quot;decided&quot; and &quot;just discussed&quot; are mixed, the build drifts.</p>
+    <p class="ptext">The finished design and Spec links can be shared with a ChatGPT project to implement the feature in code. The Markdown-page-as-briefing idea is the same as in <a href="https://designrefs.com/articles/figma-specs-markdown-context/">Figma Specs</a> from October 16. The December 17 release note adds text underlines and highlights, @mentions, embedded video, code layers, Figma file links, Cmd+F search and PDF export to Specs.</p>
+    <h2 class="psub" id="s4">From sticky notes to a first deck</h2>
+    <p class="ptext">The second scene is after a meeting. A team brainstorms on a FigJam board, the agent groups feedback into themes and outlines a presentation, and ChatGPT builds a Figma Slides deck from the board. The sample prompt asks for a short presentation summarizing design directions, feedback and open questions.</p>
+    <p class="ptext">It&#x27;s the board-to-deck flow from our November 26 piece on the <a href="https://designrefs.com/articles/figma-agent-figjam-slides-ga-board-to-deck/">Figma agent in FigJam and Slides</a>, now callable from the chat side.</p>
+    <h2 class="psub" id="s5">If it doesn&#x27;t show up, ask the admin first</h2>
+    <p class="ptext">One sentence on OpenAI&#x27;s page is practical: access depends on the plugin, your plan and workspace settings, and &quot;some connections require admin setup or approval.&quot; If blocked, contact your workspace admin.</p>
+    <p class="ptext">Setup is three steps.</p>
+    <ol class="ptext-list">
+      <li>Find the Figma plugin in the plugin directory</li>
+      <li>Install it, review permissions and connect any required apps</li>
+      <li>Start a new chat in ChatGPT or Codex, describe the result and ask it to use plugins</li>
+    </ol>
+    <p class="ptext">For teams, the December 17 release note is more specific. Admins on Figma Enterprise and Organization plans with SAML SSO can set up the plugin once for their whole team, and the feature is in beta on eligible ChatGPT Business and Enterprise plans. Members then use it under their existing Figma permissions without a separate sign-in.</p>
+    <h2 class="psub" id="s6">A short order to try</h2>
+    <ol class="ptext-list">
+      <li>Swap your current project&#x27;s name into the login prompt and just watch how three options land on the canvas</li>
+      <li>Select one and ask: &quot;Write a Spec from this option, separating what&#x27;s decided from what&#x27;s still under discussion&quot;</li>
+      <li>Read only the &quot;open questions&quot; section first. That&#x27;s where what the team hasn&#x27;t settled collects</li>
+    </ol>
+    <p class="art__note">Sources</p>
+    <ul class="ptext-list">
+      <li><a href="https://www.figma.com/blog/figma-plugin-in-chatgpt/" target="_blank" rel="noopener">Figma blog: Explore, design, and build with the Figma plugin in ChatGPT (2026-12-15)</a></li>
+      <li><a href="https://openai.com/business/plugins/figma/" target="_blank" rel="noopener">OpenAI: Figma plugin</a></li>
+      <li><a href="https://www.figma.com/release-notes/" target="_blank" rel="noopener">Figma release notes (2026-12-15, 12-17)</a></li>
+    </ul>]]></content:encoded>
+    </item>
     <item>
       <title>When one button rule needs changing, Figma library guidelines can now be edited in three places</title>
       <link>https://designrefs.com/en/articles/figma-library-guidelines-edit-three-ways/</link>

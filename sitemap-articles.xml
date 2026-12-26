@@ -3,6 +3,14 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml"
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
+    <loc>https://designrefs.com/articles/figma-plugin-chatgpt-live-canvas-spec-slides/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://designrefs.com/articles/figma-plugin-chatgpt-live-canvas-spec-slides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://designrefs.com/en/articles/figma-plugin-chatgpt-live-canvas-spec-slides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://designrefs.com/articles/figma-plugin-chatgpt-live-canvas-spec-slides/"/>
+    <image:image><image:loc>https://designrefs.com/og/figma-plugin-chatgpt-live-canvas-spec-slides.png</image:loc></image:image>
+  </url>
+  <url>
     <loc>https://designrefs.com/articles/figma-library-guidelines-edit-three-ways/</loc>
     <lastmod>2026-12-24</lastmod>
     <xhtml:link rel="alternate" hreflang="ko" href="https://designrefs.com/articles/figma-library-guidelines-edit-three-ways/"/>
@@ -329,6 +337,14 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://designrefs.com/en/articles/ai-image-commercial-use/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://designrefs.com/articles/ai-image-commercial-use/"/>
     <image:image><image:loc>https://designrefs.com/og/ai-image-commercial-use.png</image:loc></image:image>
+  </url>
+  <url>
+    <loc>https://designrefs.com/en/articles/figma-plugin-chatgpt-live-canvas-spec-slides/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <xhtml:link rel="alternate" hreflang="ko" href="https://designrefs.com/articles/figma-plugin-chatgpt-live-canvas-spec-slides/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://designrefs.com/en/articles/figma-plugin-chatgpt-live-canvas-spec-slides/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://designrefs.com/articles/figma-plugin-chatgpt-live-canvas-spec-slides/"/>
+    <image:image><image:loc>https://designrefs.com/og/en/figma-plugin-chatgpt-live-canvas-spec-slides.png</image:loc></image:image>
   </url>
   <url>
     <loc>https://designrefs.com/en/articles/figma-library-guidelines-edit-three-ways/</loc>
